@@ -35,7 +35,7 @@ window.PROJECT_DATA = {
         title: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System',
         desc: 'A compact, mobile counter-current packed-bed CO₂ absorption rig utilizing a promoted K₂CO₃ + Piperazine aqueous solvent, borosilicate 3.3 absorber column, TIG-welded SS304 frame, and ESP32 real-time multi-sensor monitoring.',
         university: 'El Sewedy University of Technology (SUT)',
-        department: 'Electrical, Electronics & Cyber Security',
+        department: 'Energy, Electrical, Electronics & Cyber Security',
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'Academic Supervision:',
         ctaExplore: 'Explore 3D Prototype',
@@ -423,9 +423,10 @@ window.PROJECT_DATA = {
         title: 'Project Team',
         subtitle: 'Second-year engineering and technology students at El Sewedy University of Technology (SUT), combining software & cybersecurity, CAD fabrication, embedded ESP32 control, and electrical & electronics engineering.',
         supervisorsLabel: 'Academic Supervisors',
-        membersLabel: 'Core Engineering Team (5 Members)',
+        membersLabel: 'Core Engineering Team (6 Members)',
         filters: [
-          { key: 'all', label: 'All Members (5)' },
+          { key: 'all', label: 'All Members (6)' },
+          { key: 'energy', label: 'Energy & Process' },
           { key: 'software', label: 'Web & Cyber Security' },
           { key: 'hardware', label: 'CAD, Hardware & Embedded' },
           { key: 'electronics', label: 'Electrical & Electronics' }
@@ -492,6 +493,18 @@ window.PROJECT_DATA = {
             skills: ['Arduino (C/C++)', 'Digital Logic', 'RLC & Op-Amp', 'Hardware Assembly', 'Circuit Testing'],
             email: 'osamaabdelsater.eg@gmail.com',
             linkedin: 'https://www.linkedin.com/in/osama-abdelsater-229780257'
+          },
+          {
+            index: '06',
+            category: 'energy',
+            track: 'Energy & Carbon Capture',
+            name: 'Afnan Mohamed Elsaid Ragheb',
+            major: 'Energy Engineering Technology · Undergraduate Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'Carbon Capture Process, Energy Systems & Performance Tracking',
+            bio: 'Collaborates on laboratory-scale CO₂ absorption analysis, thermal energy systems, and performance tracking—bringing industrial internship exposure at El Nasr Petroleum Company and Misr Petroleum Company alongside applied projects in solar thermal collectors, solar tracking, and RLC circuit analysis.',
+            skills: ['Carbon Capture', 'Energy Systems', 'AutoCAD', 'Python', 'Excel & Analysis'],
+            email: 'afnan250100365@sut.edu.eg'
           }
         ]
       },
@@ -528,7 +541,7 @@ window.PROJECT_DATA = {
         title: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية',
         desc: 'وحدة تجريبية مدمجة لامتصاص غاز ثاني أكسيد الكربون بالتدفق المتعاكس باستخدام محلول K₂CO₃ المعزّز بالبيبيرازين (PZ)، وعمود زجاجي من البوروسيليكات 3.3 محشو بحلقات راشيج، وهيكل ستانلس ستيل SS304 مع منظومة مراقبة ذكية بمتحكم ESP32.',
         university: 'جامعة السويدي للتكنولوجيا (SUT)',
-        department: 'هندسة الكهرباء والإلكترونيات والأمن السيبراني',
+        department: 'هندسة الطاقة، الكهرباء والإلكترونيات والأمن السيبراني',
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'تحت إشراف:',
         ctaExplore: 'استكشف النموذج ثلاثي الأبعاد',
@@ -916,9 +929,10 @@ window.PROJECT_DATA = {
         title: 'فريق العمل',
         subtitle: 'طلاب الفرقة الثانية بجامعة السويدي للتكنولوجيا (SUT)، يجمعون بين الأمن السيبراني وتطوير الويب، والتصميم الهندسي والتصنيع، والتحكم بمتحكم ESP32، وهندسة الكهرباء والإلكترونيات.',
         supervisorsLabel: 'الإشراف الأكاديمي',
-        membersLabel: 'أعضاء الفريق الهندسي (5 أعضاء)',
+        membersLabel: 'أعضاء الفريق الهندسي (6 أعضاء)',
         filters: [
-          { key: 'all', label: 'جميع الأعضاء (5)' },
+          { key: 'all', label: 'جميع الأعضاء (6)' },
+          { key: 'energy', label: 'الطاقة والعمليات' },
           { key: 'software', label: 'الويب والأمن السيبراني' },
           { key: 'hardware', label: 'CAD والعتاد والأنظمة المدمجة' },
           { key: 'electronics', label: 'الكهرباء والإلكترونيات' }
@@ -985,6 +999,18 @@ window.PROJECT_DATA = {
             skills: ['Arduino (C/C++)', 'المنطق الرقمي', 'RLC و Op-Amp', 'تجميع العتاد', 'اختبار الدوائر'],
             email: 'osamaabdelsater.eg@gmail.com',
             linkedin: 'https://www.linkedin.com/in/osama-abdelsater-229780257'
+          },
+          {
+            index: '06',
+            category: 'energy',
+            track: 'الطاقة والتقاط الكربون',
+            name: 'أفنان محمد السعيد راغب',
+            major: 'تكنولوجيا هندسة الطاقة · طالبة بكلية تكنولوجيا الهندسة',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'عملية التقاط الكربون، أنظمة الطاقة وتتبع الأداء',
+            bio: 'تشارك في دراسة وتحليل عملية التقاط ثاني أكسيد الكربون المعملي وأنظمة الطاقة والحرارة وتتبع مؤشرات الأداء—مدعومة بتدريب صناعي في شركتي النصر للبترول ومصر للبترول ومشاريع تطبيقية في المجمّعات الشمسية الحرارية وتتبع الشمس وتحليل دوائر RLC.',
+            skills: ['التقاط الكربون', 'أنظمة الطاقة', 'AutoCAD', 'Python', 'تحليل البيانات Excel'],
+            email: 'afnan250100365@sut.edu.eg'
           }
         ]
       },
