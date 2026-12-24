@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=5" />
+  <link rel="stylesheet" href="css/style.css?v=6" />
 </head>
 <body>
   <!-- Sticky Glassmorphic Header -->
@@ -41,6 +41,7 @@
           <li><a href="#overview" class="nav-link active" data-nav="overview">Overview</a></li>
           <li><a href="#prototype" class="nav-link" data-nav="prototype">3D Prototype</a></li>
           <li><a href="#blueprint" class="nav-link" data-nav="blueprint">Blueprint &amp; Flow</a></li>
+          <li><a href="#gallery" class="nav-link" data-nav="gallery">Gallery</a></li>
           <li><a href="#specs" class="nav-link" data-nav="specs">Specifications</a></li>
           <li><a href="#team" class="nav-link" data-nav="team">Team</a></li>
         </ul>
@@ -73,6 +74,7 @@
       <li><a href="#overview" data-nav="overview">Overview</a></li>
       <li><a href="#prototype" data-nav="prototype">3D Prototype</a></li>
       <li><a href="#blueprint" data-nav="blueprint">Blueprint &amp; Flow</a></li>
+      <li><a href="#gallery" data-nav="gallery">Gallery</a></li>
       <li><a href="#specs" data-nav="specs">Specifications</a></li>
       <li><a href="#team" data-nav="team">Team</a></li>
     </ul>
@@ -99,14 +101,17 @@
                 <path d="M12 5v14M5 12l7 7 7-7" />
               </svg>
             </a>
-            <a href="assets/Carbon_Capture_Engineering_Specifications.pdf" target="_blank" rel="noopener" class="btn btn-secondary" id="cta-pdf">
+            <a href="assets/Carbon_Capture_Project_Brief.pdf" target="_blank" rel="noopener" class="btn btn-secondary" id="cta-brief">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                 <polyline points="14 2 14 8 20 8" />
                 <line x1="12" y1="18" x2="12" y2="12" />
                 <polyline points="9 15 12 18 15 15" />
               </svg>
-              <span id="cta-pdf-text">Engineering Spec PDF</span>
+              <span id="cta-brief-text">Project Brief PDF</span>
+            </a>
+            <a href="assets/Carbon_Capture_Engineering_Specifications.pdf" target="_blank" rel="noopener" class="btn btn-secondary" id="cta-pdf">
+              <span id="cta-pdf-text">Engineering Specs PDF</span>
             </a>
           </div>
         </div>
@@ -296,7 +301,22 @@
     </section>
 
     <!-- ====================================================================
-         Section 4: Engineering Specifications, Cut List, Proofs & Safety
+         Section 4: Real Prototype & Lab Hardware Gallery
+         ==================================================================== -->
+    <section class="section section-divider" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" id="gal-eyebrow">PHYSICAL FABRICATION &amp; LAB HARDWARE</p>
+          <h2 class="section-title" id="gal-title">Real Prototype &amp; Engineering Build Gallery</h2>
+          <p class="section-subtitle" id="gal-subtitle"></p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 5: Engineering Specifications, Cut List, Proofs, Safety & Roadmap
          ==================================================================== -->
     <section class="section section-divider" id="specs">
       <div class="container">
@@ -311,6 +331,7 @@
           <button type="button" class="spec-tab-btn" role="tab" aria-selected="false" data-spec-tab="cutlist" id="tab-btn-cutlist">SS304 Cut List</button>
           <button type="button" class="spec-tab-btn" role="tab" aria-selected="false" data-spec-tab="math" id="tab-btn-math">Mathematical Proofs</button>
           <button type="button" class="spec-tab-btn" role="tab" aria-selected="false" data-spec-tab="safety" id="tab-btn-safety">Fabrication &amp; Safety</button>
+          <button type="button" class="spec-tab-btn" role="tab" aria-selected="false" data-spec-tab="roadmap" id="tab-btn-roadmap">Roadmap &amp; KPIs</button>
         </div>
 
         <!-- Tab 1: Component Specifications -->
@@ -346,6 +367,20 @@
         <!-- Tab 4: Safety & Fabrication Checks -->
         <div class="spec-panel" id="panel-safety" role="tabpanel">
           <div class="safety-grid" id="safety-grid"></div>
+        </div>
+
+        <!-- Tab 5: 13-Week Implementation Roadmap & KPIs -->
+        <div class="spec-panel" id="panel-roadmap" role="tabpanel">
+          <div class="targets-strip" id="roadmap-targets"></div>
+          <div class="table-card">
+            <div class="table-scroll">
+              <table class="spec-table">
+                <thead id="roadmap-thead"></thead>
+                <tbody id="roadmap-tbody"></tbody>
+              </table>
+            </div>
+            <div class="table-footnote" id="roadmap-footnote"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -406,7 +441,8 @@
         <div>
           <h4 class="footer-col-title" id="footer-res-title">Resources &amp; Contact</h4>
           <ul class="footer-links">
-            <li><a href="assets/Carbon_Capture_Engineering_Specifications.pdf" target="_blank" rel="noopener" id="footer-pdf-link">Download Engineering Specs (PDF)</a></li>
+            <li><a href="assets/Carbon_Capture_Project_Brief.pdf" target="_blank" rel="noopener" id="footer-brief-link">Sponsor-Ready Project Brief (10-Page PDF)</a></li>
+            <li><a href="assets/Carbon_Capture_Engineering_Specifications.pdf" target="_blank" rel="noopener" id="footer-pdf-link">Engineering Specs &amp; Cut List (PDF)</a></li>
             <li><a href="#blueprint" id="footer-bp-link">Open CAD Blueprint (A-001)</a></li>
             <li><a href="mailto:eyad250100659@sut.edu.eg" id="footer-email-link" class="mono">eyad250100659@sut.edu.eg</a></li>
           </ul>
@@ -420,19 +456,19 @@
     </div>
   </footer>
 
-  <!-- Full-Resolution Blueprint Lightbox Modal -->
+  <!-- Full-Resolution Blueprint & Gallery Lightbox Modal -->
   <div class="lightbox" id="blueprint-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
     <div class="lightbox-bar">
       <span class="lightbox-title" id="lightbox-title">Pilot CO₂ Absorption System — CAD Drawing A-001 (Scale 1:5)</span>
       <button type="button" class="lightbox-close" id="lightbox-close">Close (Esc)</button>
     </div>
     <div class="lightbox-body">
-      <img id="lightbox-img" alt="Full-resolution Pilot CO2 Absorption System CAD Drawing A-001" />
+      <img id="lightbox-img" alt="Full-resolution project engineering image" />
     </div>
   </div>
 
-  <script src="js/project-data.js?v=5"></script>
-  <script src="js/viewer3d.js?v=5"></script>
-  <script src="js/app.js?v=5"></script>
+  <script src="js/project-data.js?v=6"></script>
+  <script src="js/viewer3d.js?v=6"></script>
+  <script src="js/app.js?v=6"></script>
 </body>
 </html>

@@ -158,6 +158,7 @@
     $('hero-title').textContent = t.hero.title;
     $('hero-desc').textContent = t.hero.desc;
     $('cta-explore-text').textContent = t.hero.ctaExplore;
+    if ($('cta-brief-text')) $('cta-brief-text').textContent = t.hero.ctaBrief;
     $('cta-pdf-text').textContent = t.hero.ctaPdf;
     $('hero-panel-label').textContent = t.hero.panelLabel;
     $('hero-panel-tag').textContent = t.hero.panelTag;
@@ -252,7 +253,41 @@
       </li>
     `).join('');
 
-    // Specifications, Cut List, Math Proofs & Safety
+    // Real Prototype & Lab Hardware Gallery
+    if (t.gallery && $('gallery-grid')) {
+      $('gal-eyebrow').textContent = t.gallery.eyebrow;
+      $('gal-title').textContent = t.gallery.title;
+      $('gal-subtitle').textContent = t.gallery.subtitle;
+      $('gallery-grid').innerHTML = t.gallery.items.map((item, idx) => `
+        <article class="gallery-card" role="button" tabindex="0" data-gallery-idx="${idx}" aria-label="${escapeHtml(item.title)}">
+          <div class="gallery-media ${item.fit === 'contain' ? 'contain' : ''}">
+            <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+            <span class="gallery-tag">${escapeHtml(item.tag)}</span>
+          </div>
+          <div class="gallery-body">
+            <h3 class="gallery-title">${escapeHtml(item.title)}</h3>
+            <p class="gallery-caption">${escapeHtml(item.caption)}</p>
+          </div>
+        </article>
+      `).join('');
+
+      document.querySelectorAll('.gallery-card').forEach((card) => {
+        const trigger = () => {
+          const item = t.gallery.items[Number(card.dataset.galleryIdx)];
+          const imgEl = card.querySelector('img');
+          if (item && imgEl) openImageLightbox(imgEl.src, `${item.tag} — ${item.title}`);
+        };
+        card.addEventListener('click', trigger);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            trigger();
+          }
+        });
+      });
+    }
+
+    // Specifications, Cut List, Math Proofs, Safety & Roadmap
     $('specs-eyebrow').textContent = t.specs.eyebrow;
     $('specs-title').textContent = t.specs.title;
     $('specs-subtitle').textContent = t.specs.subtitle;
@@ -260,6 +295,7 @@
     $('tab-btn-cutlist').textContent = t.specs.tabs.cutlist;
     $('tab-btn-math').textContent = t.specs.tabs.math;
     $('tab-btn-safety').textContent = t.specs.tabs.safety;
+    if ($('tab-btn-roadmap')) $('tab-btn-roadmap').textContent = t.specs.tabs.roadmap;
 
     $('comp-thead').innerHTML = `<tr>${t.specs.compHeaders.map((h) => `<th>${escapeHtml(h)}</th>`).join('')}</tr>`;
     $('comp-tbody').innerHTML = t.specs.components.map((row) => `
@@ -298,6 +334,24 @@
         </div>
       </article>
     `).join('');
+
+    if (t.specs.roadmapRows && $('roadmap-tbody')) {
+      $('roadmap-targets').innerHTML = t.specs.roadmapTargets.map((tg) => `
+        <div class="target-box">
+          <div class="target-val">${escapeHtml(tg.val)}</div>
+          <div class="target-lbl">${escapeHtml(tg.lbl)}</div>
+        </div>
+      `).join('');
+      $('roadmap-thead').innerHTML = `<tr>${t.specs.roadmapHeaders.map((h) => `<th>${escapeHtml(h)}</th>`).join('')}</tr>`;
+      $('roadmap-tbody').innerHTML = t.specs.roadmapRows.map((row) => `
+        <tr>
+          <td>${escapeHtml(row[0])}</td>
+          <td class="val-cell">${escapeHtml(row[1])}</td>
+          <td>${escapeHtml(row[2])}</td>
+        </tr>
+      `).join('');
+      $('roadmap-footnote').innerHTML = `<strong>${escapeHtml(t.specs.roadmapFootnoteTitle)}</strong> ${escapeHtml(t.specs.roadmapFootnoteBody)}`;
+    }
 
     // Team & Supervisors
     $('team-eyebrow').textContent = t.team.eyebrow;
@@ -342,6 +396,7 @@
     $('footer-desc').textContent = t.footer.desc;
     $('footer-nav-title').textContent = t.footer.navTitle;
     $('footer-res-title').textContent = t.footer.resTitle;
+    if ($('footer-brief-link')) $('footer-brief-link').textContent = t.footer.downloadBrief;
     $('footer-pdf-link').textContent = t.footer.downloadPdf;
     $('footer-bp-link').textContent = t.footer.viewBlueprint;
     $('footer-email-link').textContent = DATA.contact.email;
@@ -352,6 +407,17 @@
     $('footer-nav-links').innerHTML = Object.entries(t.nav).map(([key, label]) => `
       <li><a href="#${key === 'overview' ? 'overview' : key}">${escapeHtml(label)}</a></li>
     `).join('');
+  }
+
+  function openImageLightbox(src, title) {
+    const lightbox = $('blueprint-lightbox');
+    const lightboxImg = $('lightbox-img');
+    const lightboxTitle = $('lightbox-title');
+    if (lightboxImg && src) lightboxImg.src = src;
+    if (lightboxTitle && title) lightboxTitle.textContent = title;
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    $('lightbox-close').focus();
   }
 
   function initInteractions() {
@@ -414,31 +480,28 @@
       });
     });
 
-    // 5. Blueprint Lightbox Modal
+    // 5. Blueprint & Gallery Lightbox Modal
     const lightbox = $('blueprint-lightbox');
-    const lightboxImg = $('lightbox-img');
     const bpImg = $('blueprint-img');
-    const openLightbox = () => {
-      if (lightboxImg && bpImg && !lightboxImg.getAttribute('src')) {
-        lightboxImg.src = bpImg.src;
-      }
-      lightbox.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      $('lightbox-close').focus();
+    const openBlueprintLightbox = () => {
+      const bpTitle = currentLang === 'ar'
+        ? 'وحدة امتصاص CO₂ التجريبية — المخطط الهندسي A-001 (مقياس 1:5)'
+        : 'Pilot CO₂ Absorption System — CAD Drawing A-001 (Scale 1:5)';
+      openImageLightbox(bpImg ? bpImg.src : '', bpTitle);
     };
     const closeLightbox = () => {
       lightbox.classList.remove('open');
       document.body.style.overflow = '';
     };
 
-    $('blueprint-trigger').addEventListener('click', openLightbox);
+    $('blueprint-trigger').addEventListener('click', openBlueprintLightbox);
     $('blueprint-trigger').addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        openLightbox();
+        openBlueprintLightbox();
       }
     });
-    $('btn-open-lightbox').addEventListener('click', openLightbox);
+    $('btn-open-lightbox').addEventListener('click', openBlueprintLightbox);
     $('lightbox-close').addEventListener('click', closeLightbox);
     lightbox.addEventListener('click', (e) => {
       if (e.target === lightbox) closeLightbox();
@@ -462,7 +525,7 @@
     });
 
     // 7. Scrollspy active nav links
-    const sections = ['overview', 'prototype', 'blueprint', 'specs', 'team'];
+    const sections = ['overview', 'prototype', 'blueprint', 'gallery', 'specs', 'team'];
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {

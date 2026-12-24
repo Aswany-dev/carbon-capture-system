@@ -23,6 +23,7 @@ window.PROJECT_DATA = {
         overview: 'Overview',
         prototype: '3D Prototype',
         blueprint: 'Blueprint & Flow',
+        gallery: 'Gallery',
         specs: 'Specifications',
         team: 'Team'
       },
@@ -38,7 +39,8 @@ window.PROJECT_DATA = {
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'Academic Supervision:',
         ctaExplore: 'Explore 3D Prototype',
-        ctaPdf: 'Engineering Spec PDF',
+        ctaBrief: 'Project Brief (10-Page PDF)',
+        ctaPdf: 'Specs & Cut List (PDF)',
         panelLabel: 'PILOT SYSTEM VERIFIED SUMMARY',
         panelTag: 'REV 7.5 cm ID',
         kpis: [
@@ -258,15 +260,66 @@ window.PROJECT_DATA = {
         ]
       },
 
+      gallery: {
+        eyebrow: 'PHYSICAL FABRICATION & LAB HARDWARE',
+        title: 'Real Prototype & Engineering Build Gallery',
+        subtitle: 'Actual workshop fabrication progress, chemical reagents, process diagrams, backflow-prevention sketches, and fluidic components. Click any card to inspect full resolution.',
+        items: [
+          {
+            src: 'assets/gallery/prototype-rig.jpg',
+            fit: 'cover',
+            tag: 'Physical Build',
+            title: 'Assembled Laboratory Prototype Rig',
+            caption: 'Fabricated steel frame with mounted transparent absorber column, bolted flange, dual lean/rich solvent tanks, submersible pump, ball drain valve, fan blower, and dry electronics junction box.'
+          },
+          {
+            src: 'assets/gallery/solvent-chemicals.jpg',
+            fit: 'cover',
+            tag: 'Solvent Reagents',
+            title: 'K₂CO₃ + Piperazine Promoted Absorbent',
+            caption: 'Laboratory-grade Qualikems Potassium Carbonate Anhydrous (K₂CO₃), Piperazine Anhydrous (C₄H₆N₂) promoter, and distilled water for aqueous CO₂ absorption experiments.'
+          },
+          {
+            src: 'assets/gallery/backflow-sketch.jpg',
+            fit: 'contain',
+            tag: 'Engineering Sketch',
+            title: 'Backflow Prevention & Column Base Detail',
+            caption: 'Hand-annotated mechanical detail showing elevated reverse-flow blower routing, silicone duckbill check valve, separated side gas inlet, and bottom liquid drain.'
+          },
+          {
+            src: 'assets/gallery/process-pfd.jpg',
+            fit: 'contain',
+            tag: 'Process Diagram',
+            title: 'Process Flow Diagram (PFD · T-101)',
+            caption: 'System schematic mapping B-101 Blower, CO₂ IN Analyzer, T-101 Packed Absorber, TK-101 Solvent Tank, P-101 Pump, Liquid Flowmeter, and CO₂ OUT Exhaust.'
+          },
+          {
+            src: 'assets/gallery/heater-co2.jpg',
+            fit: 'cover',
+            tag: 'Thermal & Gas',
+            title: 'Immersion Rod Heater & CO₂ Cartridges',
+            caption: 'Stainless-steel cartridge rod heater for controlled thermal solvent regeneration research alongside pressurized CO₂ test gas canisters.'
+          },
+          {
+            src: 'assets/gallery/tubing-fittings.jpg',
+            fit: 'cover',
+            tag: 'Fluidics & Piping',
+            title: 'Pneumatic Push-Fit Connectors & Tubing',
+            caption: 'Clear flexible chemical-loop tubing and quick-connect pneumatic fittings used for leak-tight gas and liquid routing across the rig.'
+          }
+        ]
+      },
+
       specs: {
         eyebrow: 'VERIFIED TECHNICAL DOCUMENTATION',
-        title: 'Engineering Specifications, Cut List & Proofs',
-        subtitle: 'Structured directly from the Preliminary Engineering Specifications & Fabrication Guide for workshop review and academic defense.',
+        title: 'Engineering Specifications, Cut List & Roadmap',
+        subtitle: 'Structured directly from the Engineering Fabrication Guide and the 10-page Sponsor-Ready Project Brief & Validation Plan.',
         tabs: {
           components: 'Component Specs',
           cutlist: 'SS304 Cut List',
           math: 'Mathematical Proofs',
-          safety: 'Fabrication & Safety'
+          safety: 'Fabrication & Safety',
+          roadmap: 'Roadmap & KPIs'
         },
         compHeaders: ['Parameter / Element', 'Verified Value', 'Engineering & Design Notes'],
         components: [
@@ -324,7 +377,24 @@ window.PROJECT_DATA = {
           { title: 'Unobstructed Gas Exhaust', body: 'Maintain a verified, low-restriction clean-gas outlet and engineer-reviewed pressure protection to prevent column over-pressurization.' },
           { title: 'Dry Electrical Isolation', body: 'Mount the ESP32 + OLED enclosure away from liquid splash paths with proper fusing, grounding, wire routing, and emergency shutdown.' },
           { title: 'Pre-Chemical Commissioning', body: 'Execute hydrostatic leak tests, mechanical stability checks, and sensor calibration under supervisor approval before introducing chemicals.' }
-        ]
+        ],
+        roadmapTargets: [
+          { val: '≥ 30 min', lbl: 'Target Leak-Free Continuous Run' },
+          { val: '~2 sec', lbl: 'ESP32 Sensor Telemetry Interval' },
+          { val: '13 Weeks', lbl: '6-Phase Build & Validation Plan' },
+          { val: '6 Gates', lbl: 'Mandatory Pre-Claim Validation Checks' }
+        ],
+        roadmapHeaders: ['Implementation Phase', 'Timing', 'Key Engineering Deliverable'],
+        roadmapRows: [
+          ['1. Requirements & Literature Review', 'Weeks 1 – 2', 'Design basis, safe operating envelope, and laboratory safety review.'],
+          ['2. Mechanical Design & Procurement', 'Weeks 3 – 4', 'CAD model (SolidWorks / AutoCAD), fabrication drawings, and verified BOM.'],
+          ['3. Prototype Assembly', 'Weeks 5 – 9', 'Supported absorber column, backflow-safe gas path, and closed solvent loop.'],
+          ['4. Electronics & Software Integration', 'Weeks 7 – 10', 'ESP32 C++ firmware, calibrated NDIR sensor interfaces, OLED live display & logging.'],
+          ['5. Testing & Validation', 'Weeks 11 – 12', 'Hydrostatic leak tests, sensor calibration checks, and repeated-run dataset.'],
+          ['6. Final Documentation & Demo', 'Week 13', 'Technical report, demonstration video, sponsor summary, and performance review.']
+        ],
+        roadmapFootnoteTitle: 'Validation Standard:',
+        roadmapFootnoteBody: 'All performance targets (capture estimate, repeatability, energy demand, and solvent reuse) are verified transparently through repeated calibrated runs—not claimed prior to laboratory validation.'
       },
 
       team: {
@@ -409,7 +479,8 @@ window.PROJECT_DATA = {
         desc: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System — El Sewedy University of Technology (SUT) Engineering Showcase & Interactive 3D Documentation.',
         navTitle: 'Sections',
         resTitle: 'Resources & Contact',
-        downloadPdf: 'Download Engineering Specs (PDF)',
+        downloadBrief: 'Sponsor-Ready Project Brief (10-Page PDF)',
+        downloadPdf: 'Engineering Specs & Cut List (PDF)',
         viewBlueprint: 'Open CAD Blueprint (A-001)',
         copyright: '© 2026–2027 SUT Carbon Capture Team. All rights reserved.',
         statusNote: 'El Sewedy University of Technology (SUT) · Drawing A-001'
@@ -424,6 +495,7 @@ window.PROJECT_DATA = {
         overview: 'نظرة عامة',
         prototype: 'النموذج ثلاثي الأبعاد',
         blueprint: 'المخطط والمسار',
+        gallery: 'معرض النموذج',
         specs: 'المواصفات الهندسية',
         team: 'فريق العمل'
       },
@@ -439,7 +511,8 @@ window.PROJECT_DATA = {
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'تحت إشراف:',
         ctaExplore: 'استكشف النموذج ثلاثي الأبعاد',
-        ctaPdf: 'تحميل المواصفات (PDF)',
+        ctaBrief: 'ملف المشروع الكامل (PDF)',
+        ctaPdf: 'المواصفات وقائمة القص (PDF)',
         panelLabel: 'ملخص المواصفات الهندسية المعتمدة',
         panelTag: 'قطر داخلي 7.5 سم',
         kpis: [
@@ -659,15 +732,66 @@ window.PROJECT_DATA = {
         ]
       },
 
+      gallery: {
+        eyebrow: 'التصنيع الفعلي والعتاد المعملي',
+        title: 'معرض النموذج الحقيقي ومراحل التنفيذ',
+        subtitle: 'صور حقيقية لتصنيع الهيكل والعمود والكيماويات ومخطط منع الارتداد ومخطط العمليات PFD وتوصيلات السوائل. اضغط على أي صورة لتكبيرها بدقة كاملة.',
+        items: [
+          {
+            src: 'assets/gallery/prototype-rig.jpg',
+            fit: 'cover',
+            tag: 'التصنيع الفعلي',
+            title: 'النموذج المعملي المُجمَّع بالكامل',
+            caption: 'الهيكل المعدني المصنّع مع العمود الشفاف المثبت بفلانشة علوية، وخزاني المذيب الفقير والغني، والمضخة الغاطسة، وصمام التصريف، والمنفاخ، وصندوق التوزيع الكهربائي الجاف.'
+          },
+          {
+            src: 'assets/gallery/solvent-chemicals.jpg',
+            fit: 'cover',
+            tag: 'كيماويات المذيب',
+            title: 'محلول كربونات البوتاسيوم والبيبيرازين (K₂CO₃ + PZ)',
+            caption: 'كيماويات معملية من Qualikems تشمل كربونات البوتاسيوم اللامائية (K₂CO₃) ومحفّز البيبيرازين اللامائي (C₄H₆N₂) مع الماء المقطر لتحضير محلول الامتصاص.'
+          },
+          {
+            src: 'assets/gallery/backflow-sketch.jpg',
+            fit: 'contain',
+            tag: 'مخطط هندسي',
+            title: 'تفاصيل قاعدة العمود ومنع الارتداد بالجاذبية',
+            caption: 'مخطط تفصيلي لحل الارتفاع العكسي لحماية المنفاخ، وصمام عدم الرجوع السيليكوني (Duckbill)، ومدخل الغاز الجانبي المنفصل ومخرج السائل السفلي.'
+          },
+          {
+            src: 'assets/gallery/process-pfd.jpg',
+            fit: 'contain',
+            tag: 'مخطط العمليات PFD',
+            title: 'مخطط تدفق العمليات للوحدة (T-101)',
+            caption: 'المخطط الهندسي لمسار الغاز والسائل بين المنفاخ B-101 ومحلل CO₂ والعمود المحشو T-101 وخزان المذيب TK-101 والمضخة P-101 ومقياس التدفق.'
+          },
+          {
+            src: 'assets/gallery/heater-co2.jpg',
+            fit: 'cover',
+            tag: 'الحرارة والغاز',
+            title: 'السخان القضيب الرأسي وكبسولات غاز CO₂',
+            caption: 'سخان الغمر الستانلس لتجارب التنشيط الحراري واسترجاع المذيب إلى جانب كبسولات غاز CO₂ المضغوط لاختبارات الامتصاص المعملية.'
+          },
+          {
+            src: 'assets/gallery/tubing-fittings.jpg',
+            fit: 'cover',
+            tag: 'التوصيلات والأنابيب',
+            title: 'وصلات الضغط الهوائي والأنابيب الشفافة',
+            caption: 'أنابيب مرنة شفافة ووصلات سريعة محكمة الإغلاق (Pneumatic Push-Fit) لضمان مسارات خالية من التسرب للغاز والسائل.'
+          }
+        ]
+      },
+
       specs: {
         eyebrow: 'التوثيق الهندسي المعتمد',
-        title: 'المواصفات الفنية، قائمة القطع والإثباتات الرياضية',
-        subtitle: 'مستخلصة مباشرة من دليل المواصفات الهندسية والتصنيع الأولي لمراجعة الورشة والمناقشة الأكاديمية.',
+        title: 'المواصفات الفنية، قائمة القطع وخارطة التنفيذ',
+        subtitle: 'مستخلصة مباشرة من دليل المواصفات الهندسية ومقترح المشروع الكامل (10 صفحات) لمراجعة الورشة والجهات الداعمة والمناقشة الأكاديمية.',
         tabs: {
           components: 'مواصفات المكونات',
           cutlist: 'قائمة قص SS304',
           math: 'الحسابات الهندسية',
-          safety: 'فحوصات التصنيع والسلامة'
+          safety: 'التصنيع والسلامة',
+          roadmap: 'خارطة الطريق والأداء'
         },
         compHeaders: ['العنصر / المعامل', 'القيمة المعتمدة', 'الملاحظات الهندسية والتصميمية'],
         components: [
@@ -725,7 +849,24 @@ window.PROJECT_DATA = {
           { title: 'تصريف آمن غير مقيّد للغاز', body: 'توفير مخرج غاز نظيف مفتوح ومراجعة حماية الضغط لتفادي أي انضغاط غير آمن داخل العمود.' },
           { title: 'عزل اللوحة الكهربائية', body: 'تركيب صندوق ESP32 بعيداً عن مسارات رذاذ السوائل مع توفير التأريض والفيوزات وزر إيقاف الطوارئ.' },
           { title: 'اختبارات التسرب قبل الكيماويات', body: 'تنفيذ اختبارات التسرب المائي والثبات الميكانيكي ومعايرة الحساسات بموافقة الإشراف قبل إضافة المذيب.' }
-        ]
+        ],
+        roadmapTargets: [
+          { val: '≥ 30 دقيقة', lbl: 'تشغيل مستمر بدون تسرب (مستهدف)' },
+          { val: '~2 ثانية', lbl: 'معدل تحديث قراءات ESP32' },
+          { val: '13 أسبوعاً', lbl: 'خطة تنفيذ وتحقق من 6 مراحل' },
+          { val: '6 بوابات', lbl: 'فحوصات تحقق إلزامية قبل النتائج' }
+        ],
+        roadmapHeaders: ['مرحلة التنفيذ', 'الجدول الزمني', 'المخرج الهندسي الرئيسي'],
+        roadmapRows: [
+          ['1. المتطلبات والمراجعة العلمية', 'الأسابيع 1 – 2', 'أساس التصميم، حدود التشغيل الآمن، ومراجعة السلامة المعملية.'],
+          ['2. التصميم الميكانيكي والتوريد', 'الأسابيع 3 – 4', 'نماذج CAD (SolidWorks / AutoCAD)، رسومات التصنيع، وقائمة المواد BOM.'],
+          ['3. تجميع النموذج الأولي', 'الأسابيع 5 – 9', 'تثبيت عمود الامتصاص، مسار الغاز الآمن ضد الارتداد، ودائرة المذيب المغلقة.'],
+          ['4. تكامل الإلكترونيات والبرمجيات', 'الأسابيع 7 – 10', 'برمجيات ESP32، ربط مستشعرات NDIR المعايرة، شاشة OLED وتسجيل البيانات.'],
+          ['5. الاختبار والتحقق المعملي', 'الأسابيع 11 – 12', 'اختبارات التسرب، فحوصات المعايرة، ومجموعة بيانات تجارب متكررة.'],
+          ['6. التوثيق النهائي والعرض', 'الأسبوع 13', 'التقرير الفني النهائي، فيديو العرض العملي، وملخص النتائج للجهات الداعمة.']
+        ],
+        roadmapFootnoteTitle: 'منهجية التحقق والشفافية:',
+        roadmapFootnoteBody: 'يتم التحقق من جميع مؤشرات الأداء (تقدير الالتقاط، قابلية التكرار، استهلاك الطاقة، وإعادة استخدام المذيب) عبر تجارب معملية معايرة وموثقة بشفافية كاملة.'
       },
 
       team: {
@@ -810,7 +951,8 @@ window.PROJECT_DATA = {
         desc: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية — التوثيق الهندسي التفاعلي ثلاثي الأبعاد لطلاب جامعة السويدي للتكنولوجيا (SUT).',
         navTitle: 'الأقسام',
         resTitle: 'الملفات والتواصل',
-        downloadPdf: 'تحميل دليل المواصفات (PDF)',
+        downloadBrief: 'ملف المشروع الكامل للداعمين (10 صفحات PDF)',
+        downloadPdf: 'دليل المواصفات وقائمة القص (PDF)',
         viewBlueprint: 'عرض مخطط CAD (A-001)',
         copyright: '© 2026–2027 فريق التقاط الكربون — جامعة السويدي للتكنولوجيا. جميع الحقوق محفوظة.',
         statusNote: 'جامعة السويدي للتكنولوجيا (SUT) · لوحة رقم A-001'
