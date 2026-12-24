@@ -79,15 +79,35 @@
 
     $('team-grid').innerHTML = filtered.map((m) => `
       <article class="member-card">
-        <div class="member-head">
-          ${renderAvatar(m, '')}
+        <div class="member-card-top">
+          <div class="member-kicker">
+            <span class="member-index">${escapeHtml(m.index || '')}</span>
+            <span class="member-track">${escapeHtml(m.track || '')}</span>
+          </div>
           <div>
             <h4 class="member-name">${escapeHtml(m.name)}</h4>
             <p class="member-major">${escapeHtml(m.major)}</p>
           </div>
+          <span class="member-role">${escapeHtml(m.role)}</span>
+          <p class="member-bio">${escapeHtml(m.bio)}</p>
+          ${Array.isArray(m.skills) && m.skills.length ? `
+            <div class="member-skills">
+              ${m.skills.map((s) => `<span class="skill-chip">${escapeHtml(s)}</span>`).join('')}
+            </div>
+          ` : ''}
         </div>
-        <span class="member-role">${escapeHtml(m.role)}</span>
-        <p class="member-bio">${escapeHtml(m.bio)}</p>
+        <div class="member-footer">
+          <span class="member-uni">${escapeHtml(m.university || '')}</span>
+          ${m.email ? `
+            <a class="member-email" href="mailto:${escapeHtml(m.email)}">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>${escapeHtml(m.email)}</span>
+            </a>
+          ` : ''}
+        </div>
       </article>
     `).join('');
 
@@ -133,8 +153,15 @@
       t.hero.academicYear
     ].map((txt) => `<span class="meta-chip"><strong>${escapeHtml(txt)}</strong></span>`).join('');
 
-    const supNames = t.team.supervisors.map((s) => s.name).join(' · ');
-    $('hero-supervisors').innerHTML = `${escapeHtml(t.hero.supervisorsPrefix)} <span>${escapeHtml(supNames)}</span>`;
+    const supEl = $('hero-supervisors');
+    if (t.team.supervisors && t.team.supervisors.length) {
+      const supNames = t.team.supervisors.map((s) => s.name).join(' · ');
+      supEl.innerHTML = `${escapeHtml(t.hero.supervisorsPrefix)} <span>${escapeHtml(supNames)}</span>`;
+      supEl.style.display = '';
+    } else {
+      supEl.innerHTML = '';
+      supEl.style.display = 'none';
+    }
 
     $('hero-kpi-grid').innerHTML = t.hero.kpis.map((k) => `
       <div class="kpi-item">
@@ -264,16 +291,22 @@
     $('supervisors-heading').textContent = t.team.supervisorsLabel;
     $('members-heading').textContent = t.team.membersLabel;
 
-    $('supervisors-grid').innerHTML = t.team.supervisors.map((s) => `
-      <article class="supervisor-card">
-        ${renderAvatar(s, 'emerald')}
-        <div>
-          <h4 class="member-name">${escapeHtml(s.name)}</h4>
-          <p class="member-major" style="color:var(--accent-emerald);font-weight:500;">${escapeHtml(s.title)}</p>
-          <p class="member-bio" style="margin-top:6px;">${escapeHtml(s.bio)}</p>
-        </div>
-      </article>
-    `).join('');
+    const supBlock = document.querySelector('.supervisors-block');
+    if (t.team.supervisors && t.team.supervisors.length) {
+      if (supBlock) supBlock.style.display = '';
+      $('supervisors-grid').innerHTML = t.team.supervisors.map((s) => `
+        <article class="supervisor-card">
+          <div>
+            <h4 class="member-name">${escapeHtml(s.name)}</h4>
+            <p class="member-major" style="color:var(--accent-emerald);font-weight:500;">${escapeHtml(s.title)}</p>
+            <p class="member-bio" style="margin-top:6px;">${escapeHtml(s.bio)}</p>
+          </div>
+        </article>
+      `).join('');
+    } else {
+      if (supBlock) supBlock.style.display = 'none';
+      $('supervisors-grid').innerHTML = '';
+    }
 
     $('team-filters').innerHTML = t.team.filters.map((f) => `
       <button type="button" class="filter-btn ${f.key === currentTeamFilter ? 'active' : ''}" data-filter="${f.key}">

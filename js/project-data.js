@@ -5,8 +5,8 @@
 
 window.PROJECT_DATA = {
   contact: {
-    email: 'carbon.capture.team@university.edu.eg',
-    github: 'https://github.com/',
+    email: 'eyad250100659@sut.edu.eg',
+    github: 'https://github.com/Aswany-dev/carbon-capture-system',
     pdfPath: 'assets/Carbon_Capture_Engineering_Specifications.pdf',
     blueprintPath: 'assets/blueprint.jpg',
     drawingNo: 'A-001',
@@ -30,11 +30,11 @@ window.PROJECT_DATA = {
       langSwitchCode: 'AR',
 
       hero: {
-        eyebrow: 'GRADUATION ENGINEERING PROJECT · DRAWING A-001',
+        eyebrow: 'SUT ENGINEERING PROJECT · DRAWING A-001',
         title: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System',
         desc: 'A compact, mobile counter-current packed-bed CO₂ absorption rig utilizing a promoted K₂CO₃ + Piperazine aqueous solvent, borosilicate 3.3 absorber column, TIG-welded SS304 frame, and ESP32 real-time multi-sensor monitoring.',
-        university: 'Faculty of Engineering',
-        department: 'Chemical & Mechatronics Engineering',
+        university: 'El Sewedy University of Technology (SUT)',
+        department: 'Electrical, Electronics & Cyber Security',
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'Academic Supervision:',
         ctaExplore: 'Explore 3D Prototype',
@@ -329,98 +329,77 @@ window.PROJECT_DATA = {
 
       team: {
         eyebrow: 'THE ENGINEERS BEHIND THE SYSTEM',
-        title: 'Supervisors & Project Team',
-        subtitle: 'Multidisciplinary collaboration spanning process chemistry, mechanical fabrication, embedded IoT instrumentation, and system integration.',
+        title: 'Project Team',
+        subtitle: 'Second-year engineering and technology students at El Sewedy University of Technology (SUT), combining software & cybersecurity, CAD fabrication, embedded ESP32 control, and electrical & electronics engineering.',
         supervisorsLabel: 'Academic Supervisors',
-        membersLabel: 'Engineering Team',
+        membersLabel: 'Core Engineering Team (4 Members)',
         filters: [
-          { key: 'all', label: 'All Members' },
-          { key: 'process', label: 'Process & Chemical' },
-          { key: 'mechanical', label: 'Mechanical & CAD' },
-          { key: 'embedded', label: 'Embedded & IoT' }
+          { key: 'all', label: 'All Members (4)' },
+          { key: 'software', label: 'Web & Cyber Security' },
+          { key: 'hardware', label: 'CAD, Fabrication & ESP32' },
+          { key: 'electronics', label: 'Electrical & Electronics' }
         ],
-        supervisors: [
-          {
-            initials: 'DR',
-            photo: '',
-            name: 'Dr. Supervisor Name One',
-            title: 'Lead Academic Advisor · Chemical Process Engineering',
-            bio: 'Guides packed-column absorption modeling, K₂CO₃/Piperazine solvent kinetics, and laboratory safety verification.'
-          },
-          {
-            initials: 'DR',
-            photo: '',
-            name: 'Dr. Supervisor Name Two',
-            title: 'Co-Advisor · Mechatronics & Control Systems',
-            bio: 'Supervises embedded ESP32 architecture, NDIR sensor calibration, and real-time process instrumentation.'
-          }
-        ],
+        supervisors: [],
         members: [
           {
-            initials: 'TL',
-            photo: '',
-            category: 'process',
-            name: 'Eng. Team Leader Name',
-            major: 'Chemical Engineering',
-            role: 'Team Leader & Process Design',
-            bio: 'Leads absorber column sizing, L/G mass-transfer calculations, technical documentation, and overall integration.'
+            index: '01',
+            category: 'software',
+            track: 'Software & Security',
+            name: 'Eyad Ehab Mohammed',
+            major: 'Cyber Security · Second-Year Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'Web Platform, Software & Data Security',
+            bio: 'Develops the web showcase and monitoring interface while applying secure software and database principles across hardware-to-software integration—building on practical projects in Linux data protection, hardware control, and thermoelectric energy conversion.',
+            skills: ['Python', 'JavaScript', 'HTML / CSS', 'SQL', 'Linux & Security'],
+            email: 'eyad250100659@sut.edu.eg'
           },
           {
-            initials: 'ME',
-            photo: '',
-            category: 'mechanical',
-            name: 'Eng. Mechanical Lead',
-            major: 'Mechanical Engineering',
-            role: 'SS304 Frame & CAD (A-001)',
-            bio: 'Engineered the 80×55×80 cm TIG-welded stainless frame, cut list, flange tolerances, and multi-view CAD blueprint.'
+            index: '02',
+            category: 'hardware',
+            track: 'CAD & ESP32 Control',
+            name: 'Jack Hany',
+            major: 'Electrical & Electronics Engineering · Second-Year Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'CAD Assembly, Fabrication & ESP32 Monitoring',
+            bio: 'Drives chassis virtual testing, fabrication integration, glass-column and chemical-loop setup, and ESP32 online telemetry—combining AutoCAD, Proteus, ModelSim, and Python/C++ with industrial internship experience at Jeep (AAV) and Enza.',
+            skills: ['AutoCAD', 'ESP32 / C++', 'Python', 'Proteus', 'ModelSim'],
+            email: 'Jackhany96@gmail.com'
           },
           {
-            initials: 'CE',
-            photo: '',
-            category: 'process',
-            name: 'Eng. Solvent Specialist',
-            major: 'Chemical Engineering',
-            role: 'Solvent Chemistry & Safety',
-            bio: 'Manages K₂CO₃ + Piperazine formulation, 75–85 °C thermal testing, wetted-material compatibility, and lab safety checks.'
+            index: '03',
+            category: 'electronics',
+            track: 'Electrical & Circuits',
+            name: 'Ahmed Ibrahim Ahmed',
+            major: 'Electrical & Electronics Engineering · Second-Year Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'Electrical Circuits, Microprocessors & Wiring',
+            bio: 'Specializes in electrical circuit analysis, AC/RLC bench systems, and low-level microprocessor interfacing (8085 Assembly & digital displays), supporting safe power distribution, sensor wiring, and laboratory hardware verification.',
+            skills: ['Circuit Analysis', 'AC & RLC Systems', '8085 Microprocessor', 'Assembly', 'Digital Displays'],
+            email: 'ahmed250100894@sut.edu.eg'
           },
           {
-            initials: 'ES',
-            photo: '',
-            category: 'embedded',
-            name: 'Eng. Embedded Developer',
-            major: 'Mechatronics / Computer Eng.',
-            role: 'ESP32 Firmware & Web UI',
-            bio: 'Develops C++ ESP32 firmware, OLED live readout logic, Wi-Fi telemetry streaming, and project web interface.'
-          },
-          {
-            initials: 'SI',
-            photo: '',
-            category: 'embedded',
-            name: 'Eng. Sensors & Control',
-            major: 'Electronics & Control',
-            role: 'CO₂ Sensors & Electrical Panel',
-            bio: 'Integrates dual MH-Z19B NDIR sensors, DS18B20 temperature probe, moisture traps, and dry enclosure wiring.'
-          },
-          {
-            initials: 'PI',
-            photo: '',
-            category: 'mechanical',
-            name: 'Eng. Fabrication & Testing',
-            major: 'Mechanical / Industrial Eng.',
-            role: 'Assembly, Piping & Procurement',
-            bio: 'Coordinates workshop fabrication, borosilicate column mounting, closed-loop piping, leak testing, and BOM sourcing.'
+            index: '04',
+            category: 'electronics',
+            track: 'Electronics & Testing',
+            name: 'Abdelaziz Gamal Diab',
+            major: 'Electrical & Electronics Engineering · Second-Year Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'Electronics Integration & Laboratory Testing',
+            bio: 'Focuses on practical circuit implementation, series RLC and AC circuit testing, and microprocessor display control (8085 Assembly), contributing to hands-on electronics assembly, troubleshooting, and instrumentation validation.',
+            skills: ['Circuit Analysis', 'AC & RLC Systems', '8085 Microprocessor', 'Assembly', 'Lab Testing'],
+            email: 'abdelaziz250100953@sut.edu.eg'
           }
         ]
       },
 
       footer: {
-        desc: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System — Preliminary Engineering Showcase & Interactive 3D Documentation.',
+        desc: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System — El Sewedy University of Technology (SUT) Engineering Showcase & Interactive 3D Documentation.',
         navTitle: 'Sections',
         resTitle: 'Resources & Contact',
         downloadPdf: 'Download Engineering Specs (PDF)',
         viewBlueprint: 'Open CAD Blueprint (A-001)',
-        copyright: '© 2026–2027 Carbon Capture Capstone Team. All rights reserved.',
-        statusNote: 'Preliminary Academic & Engineering Reference · Drawing A-001'
+        copyright: '© 2026–2027 SUT Carbon Capture Team. All rights reserved.',
+        statusNote: 'El Sewedy University of Technology (SUT) · Drawing A-001'
       }
     },
 
@@ -439,11 +418,11 @@ window.PROJECT_DATA = {
       langSwitchCode: 'EN',
 
       hero: {
-        eyebrow: 'مشروع تخرج هندسي · لوحة رقم A-001',
+        eyebrow: 'مشروع هندسي · جامعة السويدي للتكنولوجيا · لوحة A-001',
         title: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية',
         desc: 'وحدة تجريبية مدمجة لامتصاص غاز ثاني أكسيد الكربون بالتدفق المتعاكس باستخدام محلول K₂CO₃ المعزّز بالبيبيرازين (PZ)، وعمود زجاجي من البوروسيليكات 3.3 محشو بحلقات راشيج، وهيكل ستانلس ستيل SS304 مع منظومة مراقبة ذكية بمتحكم ESP32.',
-        university: 'كلية الهندسة',
-        department: 'الهندسة الكيميائية والميكاترونكس',
+        university: 'جامعة السويدي للتكنولوجيا (SUT)',
+        department: 'هندسة الكهرباء والإلكترونيات والأمن السيبراني',
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'تحت إشراف:',
         ctaExplore: 'استكشف النموذج ثلاثي الأبعاد',
@@ -738,98 +717,77 @@ window.PROJECT_DATA = {
 
       team: {
         eyebrow: 'المهندسون خلف هذا المشروع',
-        title: 'الإشراف الأكاديمي وفريق العمل',
-        subtitle: 'تعاون هندسي متعدد التخصصات يجمع بين هندسة العمليات الكيميائية والتصميم الميكانيكي والأنظمة المدمجة والمراقبة الذكية.',
+        title: 'فريق العمل',
+        subtitle: 'طلاب الفرقة الثانية بجامعة السويدي للتكنولوجيا (SUT)، يجمعون بين الأمن السيبراني وتطوير الويب، والتصميم الهندسي والتصنيع، والتحكم بمتحكم ESP32، وهندسة الكهرباء والإلكترونيات.',
         supervisorsLabel: 'الإشراف الأكاديمي',
-        membersLabel: 'أعضاء الفريق الهندسي',
+        membersLabel: 'أعضاء الفريق الهندسي (4 أعضاء)',
         filters: [
-          { key: 'all', label: 'جميع الأعضاء' },
-          { key: 'process', label: 'العمليات والكيمياء' },
-          { key: 'mechanical', label: 'الميكانيكا والتصميم' },
-          { key: 'embedded', label: 'الأنظمة المدمجة و IoT' }
+          { key: 'all', label: 'جميع الأعضاء (4)' },
+          { key: 'software', label: 'الويب والأمن السيبراني' },
+          { key: 'hardware', label: 'CAD والتصنيع و ESP32' },
+          { key: 'electronics', label: 'الكهرباء والإلكترونيات' }
         ],
-        supervisors: [
-          {
-            initials: 'د',
-            photo: '',
-            name: 'د. اسم المشرف الأول',
-            title: 'المشرف الأكاديمي الرئيسي · هندسة العمليات الكيميائية',
-            bio: 'يشرف على نمذجة عمود الامتصاص وحركية محلول K₂CO₃/البيبيرازين واعتماد إجراءات السلامة المعملية.'
-          },
-          {
-            initials: 'د',
-            photo: '',
-            name: 'د. اسم المشرف الثاني',
-            title: 'المشرف المشارك · الميكاترونكس والتحكم الآلي',
-            bio: 'يشرف على معمارية ESP32 ومعايرة مستشعرات الغاز NDIR ومنظومة القياس والمراقبة الفورية.'
-          }
-        ],
+        supervisors: [],
         members: [
           {
-            initials: 'TL',
-            photo: '',
-            category: 'process',
-            name: 'م. قائد الفريق',
-            major: 'الهندسة الكيميائية',
-            role: 'قائد الفريق وتصميم العمليات',
-            bio: 'يقود حسابات حجم العمود ونسبة السائل للغاز L/G وإعداد التوثيق الفني وتنسيق التكامل العام للمشروع.'
+            index: '01',
+            category: 'software',
+            track: 'البرمجيات والأمن السيبراني',
+            name: 'إياد إيهاب محمد',
+            major: 'الأمن السيبراني · الفرقة الثانية',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'منصة الويب، البرمجيات وأمن البيانات',
+            bio: 'يطوّر واجهة الموقع ومنظومة العرض والربط البرمجي مع تطبيق مبادئ أمن البيانات وقواعد البيانات الآمنة—مستنداً إلى خبرة عملية في حماية البيانات على Linux والتحكم في العتاد ونماذج تحويل الطاقة الحرارية.',
+            skills: ['Python', 'JavaScript', 'HTML / CSS', 'SQL', 'Linux والأمن السيبراني'],
+            email: 'eyad250100659@sut.edu.eg'
           },
           {
-            initials: 'ME',
-            photo: '',
-            category: 'mechanical',
-            name: 'م. مسؤول التصميم الميكانيكي',
-            major: 'الهندسة الميكانيكية',
-            role: 'هيكل SS304 ومخطط CAD (A-001)',
-            bio: 'صمم هيكل الستانلس ستيل الملحوم TIG وقائمة القص وسماحيات الفلانشات والمخطط الهندسي متعدد المساقط.'
+            index: '02',
+            category: 'hardware',
+            track: 'CAD وتحكم ESP32',
+            name: 'جاك هاني',
+            major: 'هندسة الكهرباء والإلكترونيات · الفرقة الثانية',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'التصميم الهندسي CAD والتصنيع ومراقبة ESP32',
+            bio: 'يقود الاختبار الافتراضي للهيكل وأعمال التصنيع وتكامل العمود الزجاجي والمحركات والكيماويات مع وحدة ESP32 للمراقبة المباشرة—بخبرة في AutoCAD وProteus وModelSim وPython/C++ وتدريب عملي في Jeep (AAV) وEnza.',
+            skills: ['AutoCAD', 'ESP32 / C++', 'Python', 'Proteus', 'ModelSim'],
+            email: 'Jackhany96@gmail.com'
           },
           {
-            initials: 'CE',
-            photo: '',
-            category: 'process',
-            name: 'م. أخصائي المذيب والسلامة',
-            major: 'الهندسة الكيميائية',
-            role: 'كيمياء المذيب وفحوصات السلامة',
-            bio: 'يدير تحضير محلول K₂CO₃ + PZ واختبارات التسخين 75–85 °م وتوافق الخامات المبللة وإجراءات السلامة.'
+            index: '03',
+            category: 'electronics',
+            track: 'الدوائر والكهرباء',
+            name: 'أحمد إبراهيم أحمد',
+            major: 'هندسة الكهرباء والإلكترونيات · الفرقة الثانية',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'الدوائر الكهربائية والمعالجات وتوصيل الحساسات',
+            bio: 'متخصص في تحليل الدوائر الكهربائية وأنظمة التيار المتردد ودوائر RLC وبرمجة معالج 8085 بلغة Assembly وشاشات العرض الرقمية، ويساهم في توزيع القدرة وتوصيل الحساسات والاختبارات المعملية.',
+            skills: ['تحليل الدوائر', 'أنظمة AC و RLC', 'معالج 8085', 'Assembly', 'الاختبار العملي'],
+            email: 'ahmed250100894@sut.edu.eg'
           },
           {
-            initials: 'ES',
-            photo: '',
-            category: 'embedded',
-            name: 'م. مطوّر الأنظمة المدمجة',
-            major: 'هندسة الميكاترونكس / الحاسبات',
-            role: 'برمجة ESP32 والواجهة البرمجية',
-            bio: 'يطوّر برمجيات ESP32 بلغة C++ ومنطق عرض OLED وبث البيانات الفوري وموقع المشروع التعريفي.'
-          },
-          {
-            initials: 'SI',
-            photo: '',
-            category: 'embedded',
-            name: 'م. المستشعرات ولوحة التحكم',
-            major: 'هندسة الإلكترونيات والتحكم',
-            role: 'حساسات CO₂ واللوحة الكهربائية',
-            bio: 'يُكامل مستشعري MH-Z19B ومسبار الحرارة DS18B20 ومصائد الرطوبة وتوصيلات صندوق التحكم الجاف.'
-          },
-          {
-            initials: 'PI',
-            photo: '',
-            category: 'mechanical',
-            name: 'م. التصنيع والتجميع',
-            major: 'الهندسة الميكانيكية / الصناعية',
-            role: 'التجميع والتوصيلات والمشتريات',
-            bio: 'يتابع تصنيع الورشة وتثبيت العمود الزجاجي وتوصيلات دائرة المذيب واختبارات التسرب وتوريد المكونات.'
+            index: '04',
+            category: 'electronics',
+            track: 'الإلكترونيات والقياس',
+            name: 'عبد العزيز جمال دياب',
+            major: 'هندسة الكهرباء والإلكترونيات · الفرقة الثانية',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'تكامل الإلكترونيات والاختبار المعملي',
+            bio: 'يركّز على التنفيذ العملي للدوائر الإلكترونية واختبار دوائر RLC والتيار المتردد وبرمجة المعالج الدقيق 8085، ويساهم في تجميع اللوحات الإلكترونية وفحص التوصيلات والتحقق من القياسات.',
+            skills: ['تحليل الدوائر', 'أنظمة AC و RLC', 'معالج 8085', 'Assembly', 'التحقق المعملي'],
+            email: 'abdelaziz250100953@sut.edu.eg'
           }
         ]
       },
 
       footer: {
-        desc: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية — التوثيق الهندسي التفاعلي ثلاثي الأبعاد ومواصفات التصنيع الأولية.',
+        desc: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية — التوثيق الهندسي التفاعلي ثلاثي الأبعاد لطلاب جامعة السويدي للتكنولوجيا (SUT).',
         navTitle: 'الأقسام',
         resTitle: 'الملفات والتواصل',
         downloadPdf: 'تحميل دليل المواصفات (PDF)',
         viewBlueprint: 'عرض مخطط CAD (A-001)',
-        copyright: '© 2026–2027 فريق مشروع التقاط الكربون. جميع الحقوق محفوظة.',
-        statusNote: 'مرجع هندسي وأكاديمي أولي · لوحة رقم A-001'
+        copyright: '© 2026–2027 فريق التقاط الكربون — جامعة السويدي للتكنولوجيا. جميع الحقوق محفوظة.',
+        statusNote: 'جامعة السويدي للتكنولوجيا (SUT) · لوحة رقم A-001'
       }
     }
   }
