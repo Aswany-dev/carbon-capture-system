@@ -1,0 +1,836 @@
+/* ==========================================================================
+   Centralized Bilingual Project Configuration (EN + AR)
+   Edit team members, supervisors, university metadata, or contact links here.
+   ========================================================================== */
+
+window.PROJECT_DATA = {
+  contact: {
+    email: 'carbon.capture.team@university.edu.eg',
+    github: 'https://github.com/',
+    pdfPath: 'assets/Carbon_Capture_Engineering_Specifications.pdf',
+    blueprintPath: 'assets/blueprint.jpg',
+    drawingNo: 'A-001',
+    scale: '1:5',
+    year: '2026 / 2027'
+  },
+
+  i18n: {
+    en: {
+      pageTitle: 'Smart Carbon Capture & Real-Time Monitoring System | Pilot CO₂ Absorber',
+      brandName: 'CARBON CAPTURE',
+      brandSub: 'PILOT RIG · A-001',
+      nav: {
+        overview: 'Overview',
+        prototype: '3D Prototype',
+        blueprint: 'Blueprint & Flow',
+        specs: 'Specifications',
+        team: 'Team'
+      },
+      langSwitchLabel: 'عربي',
+      langSwitchCode: 'AR',
+
+      hero: {
+        eyebrow: 'GRADUATION ENGINEERING PROJECT · DRAWING A-001',
+        title: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System',
+        desc: 'A compact, mobile counter-current packed-bed CO₂ absorption rig utilizing a promoted K₂CO₃ + Piperazine aqueous solvent, borosilicate 3.3 absorber column, TIG-welded SS304 frame, and ESP32 real-time multi-sensor monitoring.',
+        university: 'Faculty of Engineering',
+        department: 'Chemical & Mechatronics Engineering',
+        academicYear: '2026 / 2027',
+        supervisorsPrefix: 'Academic Supervision:',
+        ctaExplore: 'Explore 3D Prototype',
+        ctaPdf: 'Engineering Spec PDF',
+        panelLabel: 'PILOT SYSTEM VERIFIED SUMMARY',
+        panelTag: 'REV 7.5 cm ID',
+        kpis: [
+          { value: '80 × 55 × 80 cm', label: 'SS304 TIG-Welded Frame' },
+          { value: '50 × 7.5 cm ID', label: 'Borosilicate 3.3 Column (2.21 L)' },
+          { value: '0.88 m²', label: '10 mm Raschig Bed Area' },
+          { value: '26.5 L/min', label: 'Design Gas Flow (0.1 m/s)' }
+        ],
+        schematic: {
+          cleanGas: 'Clean Gas (MH-Z19B)',
+          spray: 'Top Spray (70 mL/min)',
+          column: 'Packed Column',
+          bed: '40 cm Raschig Bed',
+          gasIn: 'CO₂ In (26.5 L/min)',
+          pump: 'Centrifugal Pump',
+          solvent: 'K₂CO₃ + PZ Closed Loop',
+          esp: 'ESP32 + OLED'
+        }
+      },
+
+      explorer: {
+        eyebrow: 'INTERACTIVE 3D HARDWARE WALKTHROUGH',
+        title: 'Inspect Every Subsystem in 3D',
+        subtitle: 'Drag to orbit 360°, click any numbered hotspot on the rig, or step through Parts 1–8 to inspect verified dimensions, chemistry, and instrumentation.',
+        hint: 'Drag to rotate · Scroll or use +/- to zoom',
+        legendGas: 'CO₂ Gas Upflow',
+        legendLiquid: 'K₂CO₃+PZ Downflow',
+        legendHeat: '75–85 °C Heater',
+        btnOrbit: 'Auto-Orbit',
+        btnFlow: 'Flow Sim',
+        btnReset: 'Reset',
+        btnPrev: 'Previous',
+        btnNext: 'Next Part',
+        overviewTab: 'Full System',
+        parts: [
+          {
+            id: 0,
+            badge: 'FULL SYSTEM · 8 SUBSYSTEMS',
+            subsystem: 'Pilot CO₂ Absorption Rig',
+            shortTab: 'Full System',
+            title: 'Complete Counter-Current Pilot Assembly',
+            desc: 'All mechanical, chemical, and electronic subsystems integrated on a single 0.44 m² mobile stainless-steel skid. Flue gas rises through a packed glass bed while promoted alkaline solvent sprays downward to chemically absorb CO₂.',
+            specs: [
+              { k: 'External Footprint', v: '80 cm (L) × 55 cm (W) × 80 cm (H)' },
+              { k: 'Estimated Supported Load', v: '120 – 140 kg (with filled tank)' },
+              { k: 'Solvent Chemistry', v: 'K₂CO₃ + Piperazine (PZ) + H₂O' },
+              { k: 'Control & Telemetry', v: 'ESP32 + OLED + Dual MH-Z19B' }
+            ],
+            noteType: 'info',
+            noteTitle: 'Design Basis:',
+            noteBody: 'Updated to the latest confirmed 7.5 cm internal column diameter (2.21 L total volume), giving 26.5 L/min design gas flow at 0.1 m/s superficial velocity.'
+          },
+          {
+            id: 1,
+            badge: 'PART 1 / 8',
+            subsystem: 'Mechanical Structure & Mobility',
+            shortTab: '1. SS304 Frame',
+            title: 'TIG-Welded SS304 Structural Frame & Casters',
+            desc: 'Rigid laboratory skid fabricated from 40 × 40 mm square hollow stainless-steel tubes (2.0 mm wall thickness, grade SS304) with argon-shielded TIG welds, an internal shelf at 35 cm height, and 4 heavy-duty locking swivel casters.',
+            specs: [
+              { k: 'Tube Profile & Grade', v: '40 × 40 × 2.0 mm · SS304' },
+              { k: 'Frame Dimensions', v: '800 × 550 × 800 mm (excl. casters)' },
+              { k: 'Lower Shelf Elevation', v: '350 mm from base floor' },
+              { k: 'Caster Mounting', v: '4 × 5 mm SS plates + locking brakes' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'Workshop Note:',
+            noteBody: 'Confirm butt-welded vs. mitred corner joints and verify filled tank mass before cutting the 14 preliminary SS304 tube members.'
+          },
+          {
+            id: 2,
+            badge: 'PART 2 / 8',
+            subsystem: 'Mass-Transfer Vessel',
+            shortTab: '2. Glass Column',
+            title: 'Borosilicate Glass 3.3 Absorber Column',
+            desc: 'Transparent chemical-resistant cylindrical vessel enabling direct visual observation of counter-current gas-liquid distribution, flooding limits, and foaming. Secured with stainless-steel flanges and two EPDM-lined clamps.',
+            specs: [
+              { k: 'Dimensions', v: '50 cm Height × 7.5 cm ID' },
+              { k: 'Cross-Sectional Area (Ac)', v: '44.18 cm² (0.004418 m²)' },
+              { k: 'Total Internal Volume', v: '2.21 L' },
+              { k: 'Mounting Clamps', v: '2 × SS Clamps + 3 mm EPDM liners' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'Glass Safety:',
+            noteBody: 'Proposed clamp elevations (30 cm & 70 cm) must be verified against final column height; never point-clamp or structurally load the glass wall.'
+          },
+          {
+            id: 3,
+            badge: 'PART 3 / 8',
+            subsystem: 'Interfacial Contact Bed',
+            shortTab: '3. Raschig Bed',
+            title: 'Glass Raschig-Ring Packing Bed',
+            desc: 'Random-packed bed occupying 80% of the column height (40 cm) filled with inert 10 mm glass Raschig rings. Dramatically multiplies gas-liquid contact surface area while maintaining low pressure drop.',
+            specs: [
+              { k: 'Packing Bed Height', v: '40 cm (80% of column height)' },
+              { k: 'Geometric Bed Volume', v: '1.77 L' },
+              { k: 'Packing Element', v: '10 mm Glass Raschig Rings' },
+              { k: 'Est. Surface Area (Asurface)', v: '0.88 m² (at ap = 500 m²/m³)' }
+            ],
+            noteType: 'info',
+            noteTitle: 'Mass Transfer:',
+            noteBody: 'Promoted K₂CO₃ + Piperazine liquid forms a thin film across the 0.88 m² wetted glass surface, accelerating CO₂ chemical absorption kinetics.'
+          },
+          {
+            id: 4,
+            badge: 'PART 4 / 8',
+            subsystem: 'Solvent Chemistry & Thermal Loop',
+            shortTab: '4. Solvent Tanks',
+            title: 'Lean & Rich Solvent Tanks with Vertical Heater',
+            desc: 'Chemical-resistant HDPE solvent storage vessels housing the aqueous potassium carbonate (K₂CO₃) and Piperazine (PZ) solution. The rich-solvent tank integrates a sealed vertical rod heater operating at 75–85 °C.',
+            specs: [
+              { k: 'Solvent Formulation', v: 'K₂CO₃ + Piperazine (PZ) + Water' },
+              { k: 'Pilot Vessels (CAD A-001)', v: 'Tank-1 Lean & Tank-2 Rich (HDPE)' },
+              { k: 'Thermal Zone Target', v: '75 – 85 °C (Vertical Rod Heater)' },
+              { k: 'Lower Shelf Capacity', v: 'Sized up to 100 L (Tank-101 spec)' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'Heater Safety:',
+            noteBody: 'Seal the vertical rod heater gland against leaks and never energize the heater dry—full liquid immersion is mandatory at all times.'
+          },
+          {
+            id: 5,
+            badge: 'PART 5 / 8',
+            subsystem: 'Liquid Recirculation',
+            shortTab: '5. Pump & Nozzle',
+            title: 'Chemical-Resistant Centrifugal Pump & Spray Nozzle',
+            desc: 'Delivers promoted solvent from storage to the top column spray nozzle, producing uniform liquid distribution across the Raschig-ring cross section before gravity drainage returns CO₂-rich liquid to the tank.',
+            specs: [
+              { k: 'Supplied Preliminary Flow', v: '70 mL/min (L/G ≈ 2.64 L/m³)' },
+              { k: 'Target at L/G = 3 L/m³', v: '79.5 mL/min (for 26.5 L/min gas)' },
+              { k: 'Pump Type', v: 'Chemical-Resistant Centrifugal' },
+              { k: 'Operation Mode', v: 'Closed-Loop Recirculation' }
+            ],
+            noteType: 'info',
+            noteTitle: 'Wetted Compatibility:',
+            noteBody: 'All pump seals, check/drain valves, tubing, and spray nozzles must be verified chemically compatible with alkaline K₂CO₃/PZ solutions.'
+          },
+          {
+            id: 6,
+            badge: 'PART 6 / 8',
+            subsystem: 'Gas Handling & Conditioning',
+            shortTab: '6. Blower & Traps',
+            title: 'Flue-Gas Blower, Moisture Traps & Demister',
+            desc: 'Forces simulated flue gas / CO₂ mixture upward through the bottom gas inlet against downward solvent flow. Inline moisture traps at inlet and clean-gas outlet protect sensors from condensation and droplet carryover.',
+            specs: [
+              { k: 'Design Gas Flow (7.5 cm ID)', v: '26.5 L/min (at vg = 0.1 m/s)' },
+              { k: 'Original 7.0 cm Brief', v: '23.1 L/min (adjusted for 7.5 cm ID)' },
+              { k: 'Carryover Protection', v: 'Inlet & Outlet Moisture Traps' },
+              { k: 'Outlet Safety', v: 'Unobstructed vent + optional demister' }
+            ],
+            noteType: 'info',
+            noteTitle: 'Pressure Protection:',
+            noteBody: 'Adding a demister reduces entrained liquid droplets but must never restrict the clean-gas exhaust or cause unsafe column pressure build-up.'
+          },
+          {
+            id: 7,
+            badge: 'PART 7 / 8',
+            subsystem: 'Instrumentation & Sensing',
+            shortTab: '7. CO₂ Sensors',
+            title: 'Dual Selective MH-Z19B CO₂ & DS18B20 Sensors',
+            desc: 'Differential NDIR infrared CO₂ sensors (MH-Z19B) mounted after moisture traps at both gas inlet and clean-gas outlet measure real-time capture efficiency, paired with a waterproof DS18B20 probe monitoring solvent temperature.',
+            specs: [
+              { k: 'CO₂ Analyzers', v: '2 × MH-Z19B NDIR (Inlet & Outlet)' },
+              { k: 'Temperature Probe', v: 'DS18B20 (75 – 85 °C Zone)' },
+              { k: 'Efficiency Metric', v: 'η = (CO₂_in − CO₂_out) / CO₂_in' },
+              { k: 'Sensor Engineering Fix', v: 'Selective NDIR vs. broad MQ-135' }
+            ],
+            noteType: 'info',
+            noteTitle: 'Why MH-Z19B over MQ-135:',
+            noteBody: 'As flagged in the spec review, MQ-135 is a broad air-quality sensor rather than a selective CO₂ analyzer; dual NDIR MH-Z19B modules ensure valid capture readings.'
+          },
+          {
+            id: 8,
+            badge: 'PART 8 / 8',
+            subsystem: 'Embedded Control & UI',
+            shortTab: '8. ESP32 Control Box',
+            title: 'Dry Electronics Enclosure (ESP32 + Live OLED)',
+            desc: 'Splash-isolated control panel mounted on the upper right frame houses the ESP32 microcontroller, live OLED display, indicator switches, fusing, and emergency shutdown—keeping all electrical wiring separated from liquid paths.',
+            specs: [
+              { k: 'Microcontroller', v: 'ESP32 (Dual-Core + Wi-Fi)' },
+              { k: 'Local Interface', v: 'Panel-Mounted Live OLED Display' },
+              { k: 'Enclosure Protection', v: 'Dry Sealed Box + E-Stop & Fusing' },
+              { k: 'Safety Isolation', v: 'Routed away from liquid & heat zones' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'Electrical Safety:',
+            noteBody: 'Verify proper grounding, fusing, splash separation, and functional emergency-stop cut-off prior to energizing with chemical solvent.'
+          }
+        ]
+      },
+
+      blueprint: {
+        eyebrow: 'CAD ASSEMBLY & PROCESS DYNAMICS',
+        title: 'Engineering Drawing A-001 & Flow Paths',
+        subtitle: 'Multi-view orthographic and isometric mechanical layout (Scale 1:5) alongside the closed-loop liquid and counter-current gas streams.',
+        drawingLabel: 'Drawing No:',
+        scaleLabel: 'Scale:',
+        unitsLabel: 'Units:',
+        unitsVal: 'cm',
+        zoomHint: 'Click to Inspect Full Blueprint',
+        modalClose: 'Close (Esc)',
+        liquidTitle: 'Closed-Loop Liquid Solvent Path',
+        liquidSteps: [
+          { title: 'Solvent Storage (Tank-1 / Tank-101)', desc: 'Stores promoted aqueous K₂CO₃ + Piperazine solution.' },
+          { title: 'Centrifugal Pump & Feed Line', desc: 'Pumps lean solvent upward at 70–79.5 mL/min.' },
+          { title: 'Top Spray Nozzle Dispersion', desc: 'Distributes liquid evenly over the 7.5 cm ID column.' },
+          { title: 'Counter-Current Packed Bed', desc: 'Flows down 40 cm of 10 mm glass Raschig rings absorbing CO₂.' },
+          { title: 'Gravity Drain & Rich Return', desc: 'CO₂-rich solution collects at column base and returns to storage/heater tank.' }
+        ],
+        gasTitle: 'Counter-Current Gas Stream Path',
+        gasSteps: [
+          { title: 'Gas Supply / Flue Blower', desc: 'Delivers 26.5 L/min gas flow (superficial velocity 0.1 m/s).' },
+          { title: 'Inlet Moisture Trap & MH-Z19B', desc: 'Conditions feed stream and logs baseline CO₂ concentration.' },
+          { title: 'Upward Column Absorption', desc: 'Rises counter-currently through wetted Raschig packing.' },
+          { title: 'Demister & Outlet Moisture Trap', desc: 'Minimizes droplet carryover while maintaining unobstructed exhaust.' },
+          { title: 'Clean Gas Outlet & MH-Z19B', desc: 'Logs outlet CO₂ concentration to calculate live capture efficiency.' }
+        ]
+      },
+
+      specs: {
+        eyebrow: 'VERIFIED TECHNICAL DOCUMENTATION',
+        title: 'Engineering Specifications, Cut List & Proofs',
+        subtitle: 'Structured directly from the Preliminary Engineering Specifications & Fabrication Guide for workshop review and academic defense.',
+        tabs: {
+          components: 'Component Specs',
+          cutlist: 'SS304 Cut List',
+          math: 'Mathematical Proofs',
+          safety: 'Fabrication & Safety'
+        },
+        compHeaders: ['Parameter / Element', 'Verified Value', 'Engineering & Design Notes'],
+        components: [
+          ['Frame Dimensions (L × W × H)', '80 × 55 × 80 cm', 'Outer frame dimensions excluding swivel caster wheels; 0.44 m² footprint.'],
+          ['Structural Profile & Material', '40 × 40 × 2.0 mm SS304', 'Square stainless-steel hollow tubes; argon-shielded TIG welded; est. 120–140 kg load.'],
+          ['Internal Lower Shelf', '35 cm elevation', 'Positioned 350 mm above base floor for storage tank and centrifugal pump.'],
+          ['Absorber Column', '50 cm × 7.5 cm ID', 'Borosilicate Glass 3.3; updated to latest confirmed 7.5 cm internal diameter.'],
+          ['Column Internal Volume', '2.21 L', 'Calculated from Ac = 44.18 cm² and H = 50 cm.'],
+          ['Packing Bed Height & Volume', '40 cm · 1.77 L', '80% of column height; geometric packed-bed envelope volume.'],
+          ['Raschig Ring Packing', '10 mm Glass Rings', 'Est. surface area 0.88 m² based on ap = 500 m²/m³ (verify with supplier).'],
+          ['Air / Flue-Gas Blower Flow', '26.5 L/min (design)', 'Corresponds to vg = 0.1 m/s at 7.5 cm ID (23.1 L/min brief was for 7.0 cm ID).'],
+          ['Liquid Pump Flow Rate', '70 – 79.5 mL/min', '70 mL/min supplied (L/G ≈ 2.64 L/m³); 79.5 mL/min achieves L/G = 3.0 L/m³.'],
+          ['Solvent Chemistry', 'K₂CO₃ + PZ + H₂O', 'Promoted potassium carbonate with Piperazine; thermal zone 75–85 °C.'],
+          ['Smart Monitoring Suite', 'ESP32 + OLED + MH-Z19B', 'Dual selective NDIR CO₂ sensors (inlet/outlet) + DS18B20 temperature probe.']
+        ],
+        cutHeaders: ['Frame Member', 'Quantity', 'Preliminary Cut Length', 'Placement'],
+        cutList: [
+          ['Vertical Corner Columns', '4 pcs', '80 cm (800 mm) each', '4 outer corners (SS304 40×40×2 mm)'],
+          ['Longitudinal Side Beams', '4 pcs', '80 cm (800 mm) each', '2 base rails + 2 top rails'],
+          ['Transverse End Beams', '4 pcs', '55 cm (550 mm) each', '2 base ends + 2 top ends'],
+          ['Internal Shelf Cross-Beams', '2 pcs', '55 cm (550 mm) each', 'At 35 cm lower shelf elevation'],
+          ['Caster Mounting Plates', '4 pcs', '5 mm thick SS plates', 'Welded at base corners for locking casters'],
+          ['Column Mounting Clamps', '2 sets', '7.5 cm OD + 3 mm EPDM', 'Proposed at 30 cm & 70 cm elevations']
+        ],
+        cutFootnoteTitle: 'Fabrication Notice:',
+        cutFootnoteBody: 'Preliminary member list for reference. Final cut lengths depend on butt-welded, mitred, or between-post joint geometry. Confirm a signed shop drawing and actual tank dimensions before cutting.',
+        mathCards: [
+          {
+            title: '1. Structural Frame Footprint',
+            formula: 'A_frame = L × W = 0.80 m × 0.55 m = 0.44 m²\nH_ext   = 0.80 m (excl. casters)\nH_shelf = 0.35 m above frame base',
+            explain: 'Compact 0.44 m² laboratory footprint fits standard fume-hood adjacent aisles while supporting an estimated 120–140 kg loaded mass.'
+          },
+          {
+            title: '2. Absorber Column Geometry (7.5 cm ID)',
+            formula: 'A_c     = πD² / 4 = π × (0.075 m)² / 4\n        = 0.004418 m²  (= 44.18 cm²)\nV_total = A_c × H = 44.18 cm² × 50 cm = 2.21 L',
+            explain: 'Updating internal diameter from 7.0 cm to 7.5 cm increases cross-sectional area by 14.8%, directly scaling volumetric gas throughput.'
+          },
+          {
+            title: '3. Raschig Packing Bed & Surface Area',
+            formula: 'V_bed     = A_c × 40 cm = 1.77 L (0.001767 m³)\nA_surface = a_p × V_bed\n          = 500 m²/m³ × 0.001767 m³ = 0.88 m²',
+            explain: 'An 80% packed height (40 cm) of 10 mm glass Raschig rings yields ~0.88 m² of interfacial mass-transfer area inside a 1.77 L envelope.'
+          },
+          {
+            title: '4. Superficial Gas Velocity & L/G Ratio',
+            formula: 'At v_g = 0.1 m/s:\nQ_g = v_g × A_c = 0.0004418 m³/s = 26.5 L/min\nAt L/G = 3.0 L/m³  →  Q_L = 79.5 mL/min\nAt Q_L = 70 mL/min →  L/G ≈ 2.64 L/m³',
+            explain: 'Blower and liquid pump setpoints must be calibrated to the 7.5 cm ID column rather than the earlier 7.0 cm (23.1 L/min) preliminary brief.'
+          }
+        ],
+        safetyItems: [
+          { title: 'Tank Clearance & Load Check', body: 'Measure actual tank diameter, height, filled mass, and port positions before finalizing the 35 cm shelf and load safety factor.' },
+          { title: 'Joint Method Verification', body: 'Confirm external frame tolerances and corner-joint fabrication (butt vs. mitred) with the machinist prior to cutting SS304 tubes.' },
+          { title: 'Glass Column & Clamp Alignment', body: 'Verify exact glass wall thickness, flange gaskets, and clamp elevations (30 & 70 cm); never point-clamp or load the borosilicate glass.' },
+          { title: 'Chemical Compatibility Audit', body: 'Confirm every wetted valve, seal, pump impeller, gasket, nozzle, and tank matches alkaline K₂CO₃ + Piperazine at 75–85 °C.' },
+          { title: 'Heater Immersion & Sealing', body: 'Seal the vertical rod heater cleanly against leaks and strictly prohibit dry-firing—ensure full liquid immersion at all times.' },
+          { title: 'Unobstructed Gas Exhaust', body: 'Maintain a verified, low-restriction clean-gas outlet and engineer-reviewed pressure protection to prevent column over-pressurization.' },
+          { title: 'Dry Electrical Isolation', body: 'Mount the ESP32 + OLED enclosure away from liquid splash paths with proper fusing, grounding, wire routing, and emergency shutdown.' },
+          { title: 'Pre-Chemical Commissioning', body: 'Execute hydrostatic leak tests, mechanical stability checks, and sensor calibration under supervisor approval before introducing chemicals.' }
+        ]
+      },
+
+      team: {
+        eyebrow: 'THE ENGINEERS BEHIND THE SYSTEM',
+        title: 'Supervisors & Project Team',
+        subtitle: 'Multidisciplinary collaboration spanning process chemistry, mechanical fabrication, embedded IoT instrumentation, and system integration.',
+        supervisorsLabel: 'Academic Supervisors',
+        membersLabel: 'Engineering Team',
+        filters: [
+          { key: 'all', label: 'All Members' },
+          { key: 'process', label: 'Process & Chemical' },
+          { key: 'mechanical', label: 'Mechanical & CAD' },
+          { key: 'embedded', label: 'Embedded & IoT' }
+        ],
+        supervisors: [
+          {
+            initials: 'DR',
+            photo: '',
+            name: 'Dr. Supervisor Name One',
+            title: 'Lead Academic Advisor · Chemical Process Engineering',
+            bio: 'Guides packed-column absorption modeling, K₂CO₃/Piperazine solvent kinetics, and laboratory safety verification.'
+          },
+          {
+            initials: 'DR',
+            photo: '',
+            name: 'Dr. Supervisor Name Two',
+            title: 'Co-Advisor · Mechatronics & Control Systems',
+            bio: 'Supervises embedded ESP32 architecture, NDIR sensor calibration, and real-time process instrumentation.'
+          }
+        ],
+        members: [
+          {
+            initials: 'TL',
+            photo: '',
+            category: 'process',
+            name: 'Eng. Team Leader Name',
+            major: 'Chemical Engineering',
+            role: 'Team Leader & Process Design',
+            bio: 'Leads absorber column sizing, L/G mass-transfer calculations, technical documentation, and overall integration.'
+          },
+          {
+            initials: 'ME',
+            photo: '',
+            category: 'mechanical',
+            name: 'Eng. Mechanical Lead',
+            major: 'Mechanical Engineering',
+            role: 'SS304 Frame & CAD (A-001)',
+            bio: 'Engineered the 80×55×80 cm TIG-welded stainless frame, cut list, flange tolerances, and multi-view CAD blueprint.'
+          },
+          {
+            initials: 'CE',
+            photo: '',
+            category: 'process',
+            name: 'Eng. Solvent Specialist',
+            major: 'Chemical Engineering',
+            role: 'Solvent Chemistry & Safety',
+            bio: 'Manages K₂CO₃ + Piperazine formulation, 75–85 °C thermal testing, wetted-material compatibility, and lab safety checks.'
+          },
+          {
+            initials: 'ES',
+            photo: '',
+            category: 'embedded',
+            name: 'Eng. Embedded Developer',
+            major: 'Mechatronics / Computer Eng.',
+            role: 'ESP32 Firmware & Web UI',
+            bio: 'Develops C++ ESP32 firmware, OLED live readout logic, Wi-Fi telemetry streaming, and project web interface.'
+          },
+          {
+            initials: 'SI',
+            photo: '',
+            category: 'embedded',
+            name: 'Eng. Sensors & Control',
+            major: 'Electronics & Control',
+            role: 'CO₂ Sensors & Electrical Panel',
+            bio: 'Integrates dual MH-Z19B NDIR sensors, DS18B20 temperature probe, moisture traps, and dry enclosure wiring.'
+          },
+          {
+            initials: 'PI',
+            photo: '',
+            category: 'mechanical',
+            name: 'Eng. Fabrication & Testing',
+            major: 'Mechanical / Industrial Eng.',
+            role: 'Assembly, Piping & Procurement',
+            bio: 'Coordinates workshop fabrication, borosilicate column mounting, closed-loop piping, leak testing, and BOM sourcing.'
+          }
+        ]
+      },
+
+      footer: {
+        desc: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System — Preliminary Engineering Showcase & Interactive 3D Documentation.',
+        navTitle: 'Sections',
+        resTitle: 'Resources & Contact',
+        downloadPdf: 'Download Engineering Specs (PDF)',
+        viewBlueprint: 'Open CAD Blueprint (A-001)',
+        copyright: '© 2026–2027 Carbon Capture Capstone Team. All rights reserved.',
+        statusNote: 'Preliminary Academic & Engineering Reference · Drawing A-001'
+      }
+    },
+
+    ar: {
+      pageTitle: 'نظام ذكي لالتقاط الكربون والمراقبة الفورية | وحدة امتصاص CO₂ المعملية',
+      brandName: 'التقاط الكربون',
+      brandSub: 'نموذج معملي · A-001',
+      nav: {
+        overview: 'نظرة عامة',
+        prototype: 'النموذج ثلاثي الأبعاد',
+        blueprint: 'المخطط والمسار',
+        specs: 'المواصفات الهندسية',
+        team: 'فريق العمل'
+      },
+      langSwitchLabel: 'English',
+      langSwitchCode: 'EN',
+
+      hero: {
+        eyebrow: 'مشروع تخرج هندسي · لوحة رقم A-001',
+        title: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية',
+        desc: 'وحدة تجريبية مدمجة لامتصاص غاز ثاني أكسيد الكربون بالتدفق المتعاكس باستخدام محلول K₂CO₃ المعزّز بالبيبيرازين (PZ)، وعمود زجاجي من البوروسيليكات 3.3 محشو بحلقات راشيج، وهيكل ستانلس ستيل SS304 مع منظومة مراقبة ذكية بمتحكم ESP32.',
+        university: 'كلية الهندسة',
+        department: 'الهندسة الكيميائية والميكاترونكس',
+        academicYear: '2026 / 2027',
+        supervisorsPrefix: 'تحت إشراف:',
+        ctaExplore: 'استكشف النموذج ثلاثي الأبعاد',
+        ctaPdf: 'تحميل المواصفات (PDF)',
+        panelLabel: 'ملخص المواصفات الهندسية المعتمدة',
+        panelTag: 'قطر داخلي 7.5 سم',
+        kpis: [
+          { value: '80 × 55 × 80 سم', label: 'هيكل SS304 ملحوم TIG' },
+          { value: '50 × 7.5 سم', label: 'عمود بوروسيليكات 3.3 (2.21 لتر)' },
+          { value: '0.88 م²', label: 'مساحة سطح حلقات راشيج 10 مم' },
+          { value: '26.5 لتر/د', label: 'تدفق الغاز التصميمي (0.1 م/ث)' }
+        ],
+        schematic: {
+          cleanGas: 'غاز نظيف (MH-Z19B)',
+          spray: 'رش علوي (70 مل/د)',
+          column: 'عمود الامتصاص',
+          bed: 'حشو راشيج 40 سم',
+          gasIn: 'مدخل CO₂ (26.5 لتر/د)',
+          pump: 'مضخة طرد مركزي',
+          solvent: 'دائرة مذيب K₂CO₃ + PZ',
+          esp: 'ESP32 + OLED'
+        }
+      },
+
+      explorer: {
+        eyebrow: 'جولة تفاعلية ثلاثية الأبعاد للمكونات',
+        title: 'استكشف كل جزء من النظام بتقنية 3D',
+        subtitle: 'اسحب لتدوير الوحدة 360 درجة، أو انقر على أي نقطة مرقّمة على الهيكل، أو تنقّل بين الأجزاء 1 إلى 8 لاستعراض الأبعاد والحسابات الهندسية بوضوح.',
+        hint: 'اسحب للتدوير · استخدم التكبير +/- للتقريب',
+        legendGas: 'صعود غاز CO₂',
+        legendLiquid: 'هبوط مذيب K₂CO₃+PZ',
+        legendHeat: 'سخان 75–85 °م',
+        btnOrbit: 'دوران تلقائي',
+        btnFlow: 'محاكاة التدفق',
+        btnReset: 'إعادة ضبط',
+        btnPrev: 'السابق',
+        btnNext: 'الجزء التالي',
+        overviewTab: 'النظام الكامل',
+        parts: [
+          {
+            id: 0,
+            badge: 'النظام الكامل · 8 وحدات فرعية',
+            subsystem: 'وحدة امتصاص CO₂ التجريبية',
+            shortTab: 'النظام الكامل',
+            title: 'المنظومة المتكاملة لامتصاص الكربون بالتدفق المتعاكس',
+            desc: 'تجمع الوحدة كافة المكونات الميكانيكية والكيميائية والإلكترونية على قاعدة متحركة بمساحة 0.44 م². يصعد الغاز خلال عمود الحشو الزجاجي بينما يُرش المذيب القلوي من الأعلى لامتصاص CO₂ كيميائياً.',
+            specs: [
+              { k: 'الأبعاد الخارجية للهيكل', v: '80 سم (طول) × 55 سم (عرض) × 80 سم (ارتفاع)' },
+              { k: 'الحمل التقديري المدعوم', v: '120 – 140 كجم (مع الخزان الممتلئ)' },
+              { k: 'كيمياء المذيب', v: 'K₂CO₃ + بيبيرازين (PZ) + ماء مقطر' },
+              { k: 'التحكم والمراقبة', v: 'ESP32 + OLED + مستشعرا MH-Z19B' }
+            ],
+            noteType: 'info',
+            noteTitle: 'أساس التصميم:',
+            noteBody: 'تم تحديث الحسابات وفق القطر الداخلي المؤكد 7.5 سم (حجم 2.21 لتر)، ما يعطي تدفق غاز تصميمي 26.5 لتر/دقيقة عند سرعة سطحية 0.1 م/ث.'
+          },
+          {
+            id: 1,
+            badge: 'الجزء 1 / 8',
+            subsystem: 'الهيكل الميكانيكي والحركة',
+            shortTab: '1. هيكل SS304',
+            title: 'هيكل ستانلس ستيل SS304 ملحوم TIG وعجلات قفل',
+            desc: 'هيكل معملي صلب مصنوع من قطاعات مربعة مجوّفة 40 × 40 مم بسمك جدار 2.0 مم من ستانلس ستيل SS304 ملحومة بتقنية TIG مع رف سفلي على ارتفاع 35 سم و4 عجلات دوّارة بمكابح قفل فردية.',
+            specs: [
+              { k: 'القطاع والخامة', v: '40 × 40 × 2.0 مم · SS304' },
+              { k: 'أبعاد الهيكل', v: '800 × 550 × 800 مم (بدون العجلات)' },
+              { k: 'ارتفاع الرف السفلي', v: '350 مم من القاعدة' },
+              { k: 'تثبيت العجلات', v: '4 قواعد ستانلس سمك 5 مم + مكابح' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'ملاحظة الورشة:',
+            noteBody: 'يجب تأكيد نوع وصلات الزوايا (لحام تناكبي أو مشطوف) والتحقق من أبعاد ووزن الخزان الممتلئ قبل قص القطع الـ 14.'
+          },
+          {
+            id: 2,
+            badge: 'الجزء 2 / 8',
+            subsystem: 'وعاء انتقال الكتلة',
+            shortTab: '2. العمود الزجاجي',
+            title: 'عمود الامتصاص من زجاج البوروسيليكات 3.3',
+            desc: 'عمود زجاجي شفاف مقاوم للكيماويات والحرارة يتيح الرصد البصري المباشر لتوزيع السائل والغاز داخل الحشو، مثبّت بفلانشات ستانلس ومشبكين ببطانة مطاطية EPDM سمك 3 مم.',
+            specs: [
+              { k: 'الأبعاد المعتمدة', v: 'ارتفاع 50 سم × قطر داخلي 7.5 سم' },
+              { k: 'مساحة المقطع (Ac)', v: '44.18 سم² (0.004418 م²)' },
+              { k: 'الحجم الداخلي الكلي', v: '2.21 لتر' },
+              { k: 'التثبيت والحماية', v: 'مشبكان ستانلس + بطانة EPDM سمك 3 مم' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'سلامة الزجاج:',
+            noteBody: 'يجب مطابقة ارتفاع المشابك المقترح (30 و70 سم) مع الوضعية النهائية للعمود، وعدم تحميل الزجاج بأي إجهاد نقطي مباشر.'
+          },
+          {
+            id: 3,
+            badge: 'الجزء 3 / 8',
+            subsystem: 'طبقة التلامس البيني',
+            shortTab: '3. حلقات راشيج',
+            title: 'طبقة الحشو الزجاجي (حلقات راشيج 10 مم)',
+            desc: 'حشو عشوائي يشغل 80% من ارتفاع العمود (40 سم) باستخدام حلقات راشيج زجاجية بقطر 10 مم لمضاعفة مساحة التلامس بين الغاز والمذيب مع الحفاظ على فقد ضغط منخفض.',
+            specs: [
+              { k: 'ارتفاع طبقة الحشو', v: '40 سم (80% من ارتفاع العمود)' },
+              { k: 'حجم طبقة الحشو', v: '1.77 لتر (حجم هندسي)' },
+              { k: 'نوع ومقاس الحشو', v: 'حلقات راشيج زجاجية 10 مم' },
+              { k: 'مساحة السطح التقديرية', v: '0.88 م² (بافتراض ap = 500 م²/م³)' }
+            ],
+            noteType: 'info',
+            noteTitle: 'كفاءة الامتصاص:',
+            noteBody: 'يكوّن محلول K₂CO₃ + PZ طبقة سائلة رقيقة فوق مساحة 0.88 م² مما يسرّع تفاعل امتصاص غاز CO₂.'
+          },
+          {
+            id: 4,
+            badge: 'الجزء 4 / 8',
+            subsystem: 'تخزين المذيب والمنطقة الحرارية',
+            shortTab: '4. خزانات المذيب',
+            title: 'خزانات المذيب الفقير والغني مع السخان الرأسي',
+            desc: 'خزانات HDPE مقاومة للكيماويات لتخزين محلول كربونات البوتاسيوم والبيبيرازين، مع سخان قضيب رأسي محكم الإغلاق في خزان المذيب الغني يعمل عند 75–85 °م لدعم دراسات التنشيط الحراري.',
+            specs: [
+              { k: 'تركيب المذيب', v: 'K₂CO₃ + بيبيرازين (PZ) + ماء' },
+              { k: 'الخزانات في اللوحة A-001', v: 'خزان مذيب فقير + خزان مذيب غني' },
+              { k: 'نطاق التسخين', v: '75 – 85 درجة مئوية (سخان رأسي)' },
+              { k: 'سعة الرف السفلي', v: 'يدعم حتى خزان 100 لتر (Tank-101)' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'سلامة السخان:',
+            noteBody: 'يجب إحكام غلق السخان الرأسي ضد التسرب وعدم تشغيله جافاً نهائياً؛ الغمر الكامل في السائل شرط أساسي للتشغيل.'
+          },
+          {
+            id: 5,
+            badge: 'الجزء 5 / 8',
+            subsystem: 'تدوير السائل المغلق',
+            shortTab: '5. المضخة والرشاش',
+            title: 'مضخة الطرد المركزي المقاومة وفوهة الرش العلوية',
+            desc: 'تضخ المذيب المعزّز من الخزان إلى فوهة الرش أعلى العمود لتوزيع منتظم فوق حلقات راشيج، ثم يعود المحلول الغني بـ CO₂ بالجاذبية عبر خط الإرجاع السفلي.',
+            specs: [
+              { k: 'معدل الضخ الأولي', v: '70 مل/دقيقة (L/G ≈ 2.64 لتر/م³)' },
+              { k: 'المعدل المستهدف (L/G=3)', v: '79.5 مل/دقيقة (عند 26.5 لتر/د غاز)' },
+              { k: 'نوع المضخة', v: 'مضخة طرد مركزي مقاومة للكيماويات' },
+              { k: 'نمط التشغيل', v: 'دائرة إعادة تدوير مغلقة' }
+            ],
+            noteType: 'info',
+            noteTitle: 'توافق الخامات:',
+            noteBody: 'يجب التأكد من توافق جميع موانع التسرب والصمامات والأنابيب والفوهة مع محلول K₂CO₃/PZ القلوي عند حرارة التشغيل.'
+          },
+          {
+            id: 6,
+            badge: 'الجزء 6 / 8',
+            subsystem: 'تغذية وتكييف الغاز',
+            shortTab: '6. المنفاخ ومصائد الرطوبة',
+            title: 'منفاخ الغاز ومصائد الرطوبة ومزيل الرذاذ',
+            desc: 'يدفع تيار الغاز صعوداً من المدخل السفلي بعكس اتجاه هبوط السائل، مع مصائد رطوبة عند المدخل والمخرج لحماية مستشعرات الغاز من التكثف وتطاير القطرات.',
+            specs: [
+              { k: 'تدفق الغاز التصميمي', v: '26.5 لتر/دقيقة (عند vg = 0.1 م/ث)' },
+              { k: 'القيمة السابقة (7.0 سم)', v: '23.1 لتر/دقيقة (عُدّلت لقطر 7.5 سم)' },
+              { k: 'الحماية من الرطوبة', v: 'مصيدتا رطوبة عند المدخل والمخرج' },
+              { k: 'سلامة المخرج', v: 'تصريف حر بدون انضغاط + Demister اختياري' }
+            ],
+            noteType: 'info',
+            noteTitle: 'حماية الضغط:',
+            noteBody: 'مزيل الرذاذ يقلل تطاير القطرات، ولكن يجب ألا يسبب أي إعاقة لمخرج الغاز النظيف أو ارتفاعاً خطراً في ضغط العمود.'
+          },
+          {
+            id: 7,
+            badge: 'الجزء 7 / 8',
+            subsystem: 'القياس والاستشعار',
+            shortTab: '7. مستشعرات CO₂',
+            title: 'مستشعرا CO₂ انتقائيان (MH-Z19B) ومسبار DS18B20',
+            desc: 'يُركّب مستشعران بالأشعة تحت الحمراء (NDIR MH-Z19B) عند مدخل ومخرج الغاز لقياس كفاءة الالتقاط بدقة عالية، مع مستشعر حرارة DS18B20 لمراقبة نطاق 75–85 °م.',
+            specs: [
+              { k: 'محللات CO₂', v: '2 × MH-Z19B NDIR (مدخل ومخرج)' },
+              { k: 'مستشعر الحرارة', v: 'DS18B20 (منطقة التسخين والعمود)' },
+              { k: 'معادلة الكفاءة', v: 'η = (CO₂_in − CO₂_out) / CO₂_in' },
+              { k: 'تحسين القياس', v: 'NDIR انتقائي بدلاً من MQ-135 العام' }
+            ],
+            noteType: 'info',
+            noteTitle: 'لماذا MH-Z19B بدلاً من MQ-135:',
+            noteBody: 'كما أشارت المراجعة الهندسية، فإن MQ-135 مستشعر جودة هواء عام وليس محلل CO₂ انتقائي؛ لذا يضمن MH-Z19B دقة قياس حقيقية.'
+          },
+          {
+            id: 8,
+            badge: 'الجزء 8 / 8',
+            subsystem: 'التحكم والواجهة المحلية',
+            shortTab: '8. صندوق ESP32',
+            title: 'صندوق التحكم الجاف — ESP32 وشاشة OLED',
+            desc: 'لوحة تحكم محمية من الرطوبة مثبتة أعلى يمين الهيكل تحتوي على متحكم ESP32 وشاشة OLED لعرض البيانات الفورية ومفاتيح التشغيل والإيقاف الطارئ بعيداً عن مسارات السوائل.',
+            specs: [
+              { k: 'المتحكم الدقيق', v: 'ESP32 (ثنائي النواة + Wi-Fi)' },
+              { k: 'العرض المباشر', v: 'شاشة OLED مدمجة باللوحة' },
+              { k: 'العزل والحماية', v: 'صندوق جاف مع فيوزات وزر طوارئ' },
+              { k: 'توجيه الكابلات', v: 'معزولة تماماً عن السوائل والحرارة' }
+            ],
+            noteType: 'warn',
+            noteTitle: 'السلامة الكهربائية:',
+            noteBody: 'يجب التحقق من التأريض والفيوزات والعزل الكامل عن رذاذ السوائل واختبار زر الإيقاف الطارئ قبل التشغيل الكيميائي.'
+          }
+        ]
+      },
+
+      blueprint: {
+        eyebrow: 'المخطط الهندسي ومسار العملية',
+        title: 'لوحة التصميم CAD (A-001) ومسارات التدفق',
+        subtitle: 'المساقط الهندسية الكاملة والمنظور الأيزومتري بمقياس رسم 1:5 مع توضيح دائرة المذيب المغلقة ومسار الغاز المتعاكس.',
+        drawingLabel: 'رقم اللوحة:',
+        scaleLabel: 'المقياس:',
+        unitsLabel: 'الوحدات:',
+        unitsVal: 'سم',
+        zoomHint: 'اضغط لتكبير المخطط بدقة كاملة',
+        modalClose: 'إغلاق (Esc)',
+        liquidTitle: 'مسار المذيب السائل (دائرة مغلقة)',
+        liquidSteps: [
+          { title: 'خزان المذيب (Tank-1 / Tank-101)', desc: 'يخزّن محلول كربونات البوتاسيوم K₂CO₃ المعزّز بالبيبيرازين.' },
+          { title: 'مضخة الطرد المركزي وخط التغذية', desc: 'تضخ المذيب لأعلى بمعدل 70–79.5 مل/دقيقة.' },
+          { title: 'فوهة الرش العلوية', desc: 'توزع المحلول بانتظام على مقطع العمود بقطر 7.5 سم.' },
+          { title: 'طبقة الحشو بالتدفق المتعاكس', desc: 'ينساب السائل عبر 40 سم من حلقات راشيج لامتصاص CO₂.' },
+          { title: 'الصرف بالجاذبية والعودة للخزان', desc: 'يعود المحلول الغني بـ CO₂ من أسفل العمود إلى خزان التجميع.' }
+        ],
+        gasTitle: 'مسار تيار الغاز (صعود متعاكس)',
+        gasSteps: [
+          { title: 'مصدر الغاز / المنفاخ', desc: 'يدفع الغاز بمعدل 26.5 لتر/دقيقة (بسرعة سطحية 0.1 م/ث).' },
+          { title: 'مصيدة الرطوبة ومستشعر المدخل', desc: 'تزيل الرطوبة وتقيس تركيز CO₂ الداخل عبر MH-Z19B.' },
+          { title: 'الامتصاص الصاعد داخل العمود', desc: 'يتلامس الغاز الصاعد مع غشاء المذيب الهابط فوق حلقات راشيج.' },
+          { title: 'مزيل الرذاذ ومصيدة المخرج', desc: 'تقلل تطاير القطرات مع إبقاء مخرج الغاز مفتوحاً وآمناً.' },
+          { title: 'مخرج الغاز النظيف ومستشعر المخرج', desc: 'يقيس تركيز CO₂ الخارج لحساب كفاءة الالتقاط لحظياً.' }
+        ]
+      },
+
+      specs: {
+        eyebrow: 'التوثيق الهندسي المعتمد',
+        title: 'المواصفات الفنية، قائمة القطع والإثباتات الرياضية',
+        subtitle: 'مستخلصة مباشرة من دليل المواصفات الهندسية والتصنيع الأولي لمراجعة الورشة والمناقشة الأكاديمية.',
+        tabs: {
+          components: 'مواصفات المكونات',
+          cutlist: 'قائمة قص SS304',
+          math: 'الحسابات الهندسية',
+          safety: 'فحوصات التصنيع والسلامة'
+        },
+        compHeaders: ['العنصر / المعامل', 'القيمة المعتمدة', 'الملاحظات الهندسية والتصميمية'],
+        components: [
+          ['أبعاد الهيكل (ط × ع × ار)', '80 × 55 × 80 سم', 'الأبعاد الخارجية بدون العجلات؛ مساحة القاعدة 0.44 م².'],
+          ['قطاع وخامة الهيكل', '40 × 40 × 2.0 مم SS304', 'مواسير مربعة ستانلس ستيل ملحومة TIG بغاز الأرجون؛ حمل 120–140 كجم.'],
+          ['الرف السفلي الداخلي', 'ارتفاع 35 سم', 'مخصص لحمل خزان المحلول ومضخة الطرد المركزي.'],
+          ['عمود الامتصاص الزجاجي', '50 سم × قطر داخلي 7.5 سم', 'زجاج بوروسيليكات 3.3؛ مُصحّح وفق أحدث قطر داخلي مؤكد.'],
+          ['الحجم الداخلي للعمود', '2.21 لتر', 'محسوب من مساحة المقطع 44.18 سم² وارتفاع 50 سم.'],
+          ['طبقة الحشو وحجمها', '40 سم · 1.77 لتر', 'تمثل 80% من ارتفاع العمود (حجم الغلاف الهندسي للحشو).'],
+          ['حلقات راشيج الزجاجية', '10 مم', 'مساحة سطح تقديرية 0.88 م² بافتراض ap = 500 م²/م³.'],
+          ['معدل تدفق الغاز التصميمي', '26.5 لتر/دقيقة', 'يقابل سرعة 0.1 م/ث لقطر 7.5 سم (قيمة 23.1 كانت لقطر 7.0 سم).'],
+          ['معدل ضخ السائل', '70 – 79.5 مل/دقيقة', '70 مل/د يعطي L/G ≈ 2.64 لتر/م³؛ و79.5 مل/د يحقق L/G = 3.0 لتر/م³.'],
+          ['كيمياء المذيب', 'K₂CO₃ + PZ + H₂O', 'كربونات بوتاسيوم معزّزة بالبيبيرازين؛ نطاق حراري 75–85 °م.'],
+          ['منظومة المراقبة الذكية', 'ESP32 + OLED + MH-Z19B', 'مستشعرا CO₂ انتقائيان عند المدخل والمخرج + مسبار حرارة DS18B20.']
+        ],
+        cutHeaders: ['عنصر الهيكل', 'الكمية', 'طول القص الأولي', 'الموقع'],
+        cutList: [
+          ['أعمدة الزوايا الرأسية', '4 قطع', '80 سم (800 مم) للقطعة', 'الزوايا الأربع (SS304 40×40×2 مم)'],
+          ['الكمرات الطولية الجانبية', '4 قطع', '80 سم (800 مم) للقطعة', '2 في القاعدة + 2 في القمة'],
+          ['الكمرات العرضية الطرفية', '4 قطع', '55 سم (550 مم) للقطعة', '2 في القاعدة + 2 في القمة'],
+          ['عوارض الرف السفلي', 'قطعتان', '55 سم (550 مم) للقطعة', 'على ارتفاع 35 سم من القاعدة'],
+          ['ألواح تثبيت العجلات', '4 ألواح', 'سمك 5 مم ستانلس', 'ملحومة بالزوايا السفلية للعجلات'],
+          ['مشابك تثبيت العمود', 'طقمـان', 'قطر 7.5 سم + بطانة EPDM 3 مم', 'مقترحة على ارتفاع 30 و70 سم']
+        ],
+        cutFootnoteTitle: 'تنويه التصنيع:',
+        cutFootnoteBody: 'قائمة القطع أولية للمراجعة؛ تختلف أطوال القص الدقيقة حسب طريقة اللحام (تناكبي أو مشطوف). يجب اعتماد رسم ورشة نهائي وقياس الخزان الفعلي قبل القص.',
+        mathCards: [
+          {
+            title: '1. أبعاد ومساحة قاعدة الهيكل',
+            formula: 'A_frame = L × W = 0.80 m × 0.55 m = 0.44 m²\nH_ext   = 0.80 m (excl. casters)\nH_shelf = 0.35 m above frame base',
+            explain: 'مساحة قاعدة مدمجة 0.44 م² تتيح الحركة السهلة داخل المختبر مع قدرة تحمل تقديرية تتراوح بين 120 و140 كجم.'
+          },
+          {
+            title: '2. هندسة عمود الامتصاص (قطر 7.5 سم)',
+            formula: 'A_c     = πD² / 4 = π × (0.075 m)² / 4\n        = 0.004418 m²  (= 44.18 cm²)\nV_total = A_c × H = 44.18 cm² × 50 cm = 2.21 L',
+            explain: 'تحديث القطر الداخلي من 7.0 إلى 7.5 سم يرفع مساحة المقطع بنسبة 14.8% مما ينعكس مباشرة على تدفق الغاز المطلوب.'
+          },
+          {
+            title: '3. حجم ومساحة سطح حشو راشيج',
+            formula: 'V_bed     = A_c × 40 cm = 1.77 L (0.001767 m³)\nA_surface = a_p × V_bed\n          = 500 m²/m³ × 0.001767 m³ = 0.88 m²',
+            explain: 'تغطية 80% من ارتفاع العمود (40 سم) بحلقات راشيج 10 مم توفر مساحة تلامس فعّالة تقارب 0.88 م² داخل حجم 1.77 لتر.'
+          },
+          {
+            title: '4. السرعة السطحية للغاز ونسبة السائل للغاز (L/G)',
+            formula: 'At v_g = 0.1 m/s:\nQ_g = v_g × A_c = 0.0004418 m³/s = 26.5 L/min\nAt L/G = 3.0 L/m³  →  Q_L = 79.5 mL/min\nAt Q_L = 70 mL/min →  L/G ≈ 2.64 L/m³',
+            explain: 'يجب ضبط سرعة المنفاخ والمضخة وفق حسابات القطر الجديد 7.5 سم بدلاً من قيمة 23.1 لتر/دقيقة السابقة.'
+          }
+        ],
+        safetyItems: [
+          { title: 'فحص أبعاد الخزان والأحمال', body: 'قياس قطر وارتفاع ووزن الخزان الممتلئ ومواقع الفتحات قبل تثبيت الرف السفلي ومعامل الأمان.' },
+          { title: 'اعتماد طريقة وصلات اللحام', body: 'تأكيد ما إذا كانت أبعاد الهيكل خارجية وتحديد أسلوب القص واللحام مع فني الورشة قبل التنفيذ.' },
+          { title: 'ضبط ارتفاعات ومشابك العمود', body: 'التأكد من سمك جدار الزجاج والجوانات ومواقع المشابك (30 و70 سم) وعدم تحميل الزجاج بأي ضغط نقطي.' },
+          { title: 'مراجعة التوافق الكيميائي', body: 'التحقق من مقاومة كل صمام ومضخة وجوان وفوهة لمحلول K₂CO₃/PZ القلوي عند درجات حرارة التشغيل.' },
+          { title: 'غمر وإحكام السخان الرأسي', body: 'إحكام عزل السخان ضد التسرب ومنع تشغيله جافاً نهائياً لضمان السلامة الحرارية.' },
+          { title: 'تصريف آمن غير مقيّد للغاز', body: 'توفير مخرج غاز نظيف مفتوح ومراجعة حماية الضغط لتفادي أي انضغاط غير آمن داخل العمود.' },
+          { title: 'عزل اللوحة الكهربائية', body: 'تركيب صندوق ESP32 بعيداً عن مسارات رذاذ السوائل مع توفير التأريض والفيوزات وزر إيقاف الطوارئ.' },
+          { title: 'اختبارات التسرب قبل الكيماويات', body: 'تنفيذ اختبارات التسرب المائي والثبات الميكانيكي ومعايرة الحساسات بموافقة الإشراف قبل إضافة المذيب.' }
+        ]
+      },
+
+      team: {
+        eyebrow: 'المهندسون خلف هذا المشروع',
+        title: 'الإشراف الأكاديمي وفريق العمل',
+        subtitle: 'تعاون هندسي متعدد التخصصات يجمع بين هندسة العمليات الكيميائية والتصميم الميكانيكي والأنظمة المدمجة والمراقبة الذكية.',
+        supervisorsLabel: 'الإشراف الأكاديمي',
+        membersLabel: 'أعضاء الفريق الهندسي',
+        filters: [
+          { key: 'all', label: 'جميع الأعضاء' },
+          { key: 'process', label: 'العمليات والكيمياء' },
+          { key: 'mechanical', label: 'الميكانيكا والتصميم' },
+          { key: 'embedded', label: 'الأنظمة المدمجة و IoT' }
+        ],
+        supervisors: [
+          {
+            initials: 'د',
+            photo: '',
+            name: 'د. اسم المشرف الأول',
+            title: 'المشرف الأكاديمي الرئيسي · هندسة العمليات الكيميائية',
+            bio: 'يشرف على نمذجة عمود الامتصاص وحركية محلول K₂CO₃/البيبيرازين واعتماد إجراءات السلامة المعملية.'
+          },
+          {
+            initials: 'د',
+            photo: '',
+            name: 'د. اسم المشرف الثاني',
+            title: 'المشرف المشارك · الميكاترونكس والتحكم الآلي',
+            bio: 'يشرف على معمارية ESP32 ومعايرة مستشعرات الغاز NDIR ومنظومة القياس والمراقبة الفورية.'
+          }
+        ],
+        members: [
+          {
+            initials: 'TL',
+            photo: '',
+            category: 'process',
+            name: 'م. قائد الفريق',
+            major: 'الهندسة الكيميائية',
+            role: 'قائد الفريق وتصميم العمليات',
+            bio: 'يقود حسابات حجم العمود ونسبة السائل للغاز L/G وإعداد التوثيق الفني وتنسيق التكامل العام للمشروع.'
+          },
+          {
+            initials: 'ME',
+            photo: '',
+            category: 'mechanical',
+            name: 'م. مسؤول التصميم الميكانيكي',
+            major: 'الهندسة الميكانيكية',
+            role: 'هيكل SS304 ومخطط CAD (A-001)',
+            bio: 'صمم هيكل الستانلس ستيل الملحوم TIG وقائمة القص وسماحيات الفلانشات والمخطط الهندسي متعدد المساقط.'
+          },
+          {
+            initials: 'CE',
+            photo: '',
+            category: 'process',
+            name: 'م. أخصائي المذيب والسلامة',
+            major: 'الهندسة الكيميائية',
+            role: 'كيمياء المذيب وفحوصات السلامة',
+            bio: 'يدير تحضير محلول K₂CO₃ + PZ واختبارات التسخين 75–85 °م وتوافق الخامات المبللة وإجراءات السلامة.'
+          },
+          {
+            initials: 'ES',
+            photo: '',
+            category: 'embedded',
+            name: 'م. مطوّر الأنظمة المدمجة',
+            major: 'هندسة الميكاترونكس / الحاسبات',
+            role: 'برمجة ESP32 والواجهة البرمجية',
+            bio: 'يطوّر برمجيات ESP32 بلغة C++ ومنطق عرض OLED وبث البيانات الفوري وموقع المشروع التعريفي.'
+          },
+          {
+            initials: 'SI',
+            photo: '',
+            category: 'embedded',
+            name: 'م. المستشعرات ولوحة التحكم',
+            major: 'هندسة الإلكترونيات والتحكم',
+            role: 'حساسات CO₂ واللوحة الكهربائية',
+            bio: 'يُكامل مستشعري MH-Z19B ومسبار الحرارة DS18B20 ومصائد الرطوبة وتوصيلات صندوق التحكم الجاف.'
+          },
+          {
+            initials: 'PI',
+            photo: '',
+            category: 'mechanical',
+            name: 'م. التصنيع والتجميع',
+            major: 'الهندسة الميكانيكية / الصناعية',
+            role: 'التجميع والتوصيلات والمشتريات',
+            bio: 'يتابع تصنيع الورشة وتثبيت العمود الزجاجي وتوصيلات دائرة المذيب واختبارات التسرب وتوريد المكونات.'
+          }
+        ]
+      },
+
+      footer: {
+        desc: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية — التوثيق الهندسي التفاعلي ثلاثي الأبعاد ومواصفات التصنيع الأولية.',
+        navTitle: 'الأقسام',
+        resTitle: 'الملفات والتواصل',
+        downloadPdf: 'تحميل دليل المواصفات (PDF)',
+        viewBlueprint: 'عرض مخطط CAD (A-001)',
+        copyright: '© 2026–2027 فريق مشروع التقاط الكربون. جميع الحقوق محفوظة.',
+        statusNote: 'مرجع هندسي وأكاديمي أولي · لوحة رقم A-001'
+      }
+    }
+  }
+};
