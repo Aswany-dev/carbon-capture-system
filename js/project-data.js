@@ -332,11 +332,11 @@ window.PROJECT_DATA = {
         title: 'Project Team',
         subtitle: 'Second-year engineering and technology students at El Sewedy University of Technology (SUT), combining software & cybersecurity, CAD fabrication, embedded ESP32 control, and electrical & electronics engineering.',
         supervisorsLabel: 'Academic Supervisors',
-        membersLabel: 'Core Engineering Team (4 Members)',
+        membersLabel: 'Core Engineering Team (5 Members)',
         filters: [
-          { key: 'all', label: 'All Members (4)' },
+          { key: 'all', label: 'All Members (5)' },
           { key: 'software', label: 'Web & Cyber Security' },
-          { key: 'hardware', label: 'CAD, Fabrication & ESP32' },
+          { key: 'hardware', label: 'CAD, Hardware & Embedded' },
           { key: 'electronics', label: 'Electrical & Electronics' }
         ],
         supervisors: [],
@@ -388,6 +388,19 @@ window.PROJECT_DATA = {
             bio: 'Focuses on practical circuit implementation, series RLC and AC circuit testing, and microprocessor display control (8085 Assembly), contributing to hands-on electronics assembly, troubleshooting, and instrumentation validation.',
             skills: ['Circuit Analysis', 'AC & RLC Systems', '8085 Microprocessor', 'Assembly', 'Lab Testing'],
             email: 'abdelaziz250100953@sut.edu.eg'
+          },
+          {
+            index: '05',
+            category: 'hardware',
+            track: 'Hardware & Embedded',
+            name: 'Osama Abdelsater Abdallah',
+            major: 'Electrical & Electronics Engineering · Second-Year Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'Hardware Assembly, Digital Logic & Embedded Prototyping',
+            bio: 'Builds and tests physical electronic assemblies, microcontroller-driven hardware (Arduino C/C++), digital logic circuits (logic gates, flip-flops, counters), and RLC/Op-Amp resonance setups supporting reliable system hardware integration.',
+            skills: ['Arduino (C/C++)', 'Digital Logic', 'RLC & Op-Amp', 'Hardware Assembly', 'Circuit Testing'],
+            email: 'osamaabdelsater.eg@gmail.com',
+            linkedin: 'https://www.linkedin.com/in/osama-abdelsater-229780257'
           }
         ]
       },
@@ -720,11 +733,11 @@ window.PROJECT_DATA = {
         title: 'فريق العمل',
         subtitle: 'طلاب الفرقة الثانية بجامعة السويدي للتكنولوجيا (SUT)، يجمعون بين الأمن السيبراني وتطوير الويب، والتصميم الهندسي والتصنيع، والتحكم بمتحكم ESP32، وهندسة الكهرباء والإلكترونيات.',
         supervisorsLabel: 'الإشراف الأكاديمي',
-        membersLabel: 'أعضاء الفريق الهندسي (4 أعضاء)',
+        membersLabel: 'أعضاء الفريق الهندسي (5 أعضاء)',
         filters: [
-          { key: 'all', label: 'جميع الأعضاء (4)' },
+          { key: 'all', label: 'جميع الأعضاء (5)' },
           { key: 'software', label: 'الويب والأمن السيبراني' },
-          { key: 'hardware', label: 'CAD والتصنيع و ESP32' },
+          { key: 'hardware', label: 'CAD والعتاد والأنظمة المدمجة' },
           { key: 'electronics', label: 'الكهرباء والإلكترونيات' }
         ],
         supervisors: [],
@@ -776,6 +789,19 @@ window.PROJECT_DATA = {
             bio: 'يركّز على التنفيذ العملي للدوائر الإلكترونية واختبار دوائر RLC والتيار المتردد وبرمجة المعالج الدقيق 8085، ويساهم في تجميع اللوحات الإلكترونية وفحص التوصيلات والتحقق من القياسات.',
             skills: ['تحليل الدوائر', 'أنظمة AC و RLC', 'معالج 8085', 'Assembly', 'التحقق المعملي'],
             email: 'abdelaziz250100953@sut.edu.eg'
+          },
+          {
+            index: '05',
+            category: 'hardware',
+            track: 'العتاد والأنظمة المدمجة',
+            name: 'أسامة عبد الساتر عبد الله',
+            major: 'هندسة الكهرباء والإلكترونيات · الفرقة الثانية',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'تجميع العتاد، المنطق الرقمي والنماذج المدمجة',
+            bio: 'يعمل على تجميع واختبار المكونات الإلكترونية والعتاد المدمج باستخدام Arduino (C/C++) وتصميم الدوائر الرقمية (البوابات المنطقية والقلابات والعدادات) وتحليل دوائر RLC ومضخمات العمليات Op-Amp لدعم تكامل النظام العملي.',
+            skills: ['Arduino (C/C++)', 'المنطق الرقمي', 'RLC و Op-Amp', 'تجميع العتاد', 'اختبار الدوائر'],
+            email: 'osamaabdelsater.eg@gmail.com',
+            linkedin: 'https://www.linkedin.com/in/osama-abdelsater-229780257'
           }
         ]
       },

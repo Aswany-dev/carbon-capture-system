@@ -77,7 +77,10 @@
       ? t.team.members
       : t.team.members.filter((m) => m.category === currentTeamFilter);
 
-    $('team-grid').innerHTML = filtered.map((m) => `
+    const grid = $('team-grid');
+    grid.dataset.odd = filtered.length > 1 && filtered.length % 2 === 1 ? 'true' : 'false';
+
+    grid.innerHTML = filtered.map((m) => `
       <article class="member-card">
         <div class="member-card-top">
           <div class="member-kicker">
@@ -98,15 +101,27 @@
         </div>
         <div class="member-footer">
           <span class="member-uni">${escapeHtml(m.university || '')}</span>
-          ${m.email ? `
-            <a class="member-email" href="mailto:${escapeHtml(m.email)}">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <rect x="2" y="4" width="20" height="16" rx="2" />
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-              </svg>
-              <span>${escapeHtml(m.email)}</span>
-            </a>
-          ` : ''}
+          <div class="member-links">
+            ${m.email ? `
+              <a class="member-email" href="mailto:${escapeHtml(m.email)}">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>${escapeHtml(m.email)}</span>
+              </a>
+            ` : ''}
+            ${m.linkedin ? `
+              <a class="member-social" href="${escapeHtml(m.linkedin)}" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            ` : ''}
+          </div>
         </div>
       </article>
     `).join('');

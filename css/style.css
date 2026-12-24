@@ -1402,6 +1402,13 @@ html[lang="ar"] .sub-heading {
   gap: 20px;
 }
 
+.team-grid[data-odd="true"] .member-card:last-child {
+  grid-column: 1 / -1;
+  max-width: calc(50% - 10px);
+  width: 100%;
+  margin-inline: auto;
+}
+
 .member-card {
   background: var(--bg-surface-1);
   border: 1px solid var(--border-subtle);
@@ -1532,7 +1539,15 @@ html[lang="ar"] .skill-chip {
   color: var(--text-muted);
 }
 
-.member-email {
+.member-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.member-email,
+.member-social {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1543,7 +1558,8 @@ html[lang="ar"] .skill-chip {
   direction: ltr;
 }
 
-.member-email:hover {
+.member-email:hover,
+.member-social:hover {
   color: var(--accent-cyan);
 }
 
@@ -1740,7 +1756,11 @@ html[lang="ar"] .footer-col-title {
   .member-footer {
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;
+    gap: 8px;
+  }
+
+  .team-grid[data-odd="true"] .member-card:last-child {
+    max-width: 100%;
   }
 
   .stage-top-hud {
