@@ -306,6 +306,27 @@ window.PROJECT_DATA = {
             tag: 'Fluidics & Piping',
             title: 'Pneumatic Push-Fit Connectors & Tubing',
             caption: 'Clear flexible chemical-loop tubing and quick-connect pneumatic fittings used for leak-tight gas and liquid routing across the rig.'
+          },
+          {
+            src: 'assets/gallery/cad-isometric.jpg',
+            fit: 'cover',
+            tag: '3D CAD Assembly',
+            title: '3D Full-System CAD Model (Isometric)',
+            caption: 'Full digital twin assembly modeled in CAD verifying frame clearances, vertical column alignment, dual tank placement, blower mount, and centrifugal pump layout.'
+          },
+          {
+            src: 'assets/gallery/cad-top-routing.jpg',
+            fit: 'cover',
+            tag: 'CAD Piping Plan',
+            title: 'Top-View CAD Piping & Clearance Check',
+            caption: 'Top orthographic CAD view mapping fluid line routing between the absorber column, circulation pump, and solvent tanks prior to workshop assembly.'
+          },
+          {
+            src: 'assets/gallery/column-tube.jpg',
+            fit: 'cover',
+            tag: 'Absorber Vessel',
+            title: 'Transparent 50 cm Absorber Column Cylinder',
+            caption: 'Clear cylindrical column received and inspected prior to flange mounting, EPDM-lined clamping, and glass Raschig-ring packing.'
           }
         ]
       },
@@ -778,6 +799,27 @@ window.PROJECT_DATA = {
             tag: 'التوصيلات والأنابيب',
             title: 'وصلات الضغط الهوائي والأنابيب الشفافة',
             caption: 'أنابيب مرنة شفافة ووصلات سريعة محكمة الإغلاق (Pneumatic Push-Fit) لضمان مسارات خالية من التسرب للغاز والسائل.'
+          },
+          {
+            src: 'assets/gallery/cad-isometric.jpg',
+            fit: 'cover',
+            tag: 'نموذج CAD ثلاثي الأبعاد',
+            title: 'تجميع النظام الكامل في برنامج CAD (أيزومتري)',
+            caption: 'النموذج الرقمي الكامل للوحدة للتحقق من خلوص الهيكل ومحاذاة عمود الامتصاص ومواقع الخزانين والمنفاخ ومضخة التدوير قبل التصنيع.'
+          },
+          {
+            src: 'assets/gallery/cad-top-routing.jpg',
+            fit: 'cover',
+            tag: 'مخطط توصيلات CAD',
+            title: 'المسقط العلوي لمسارات الأنابيب في CAD',
+            caption: 'فحص المسار العلوي لخطوط السوائل والغاز بين عمود الامتصاص والمضخة والخزانين لضمان سهولة التركيب والصيانة.'
+          },
+          {
+            src: 'assets/gallery/column-tube.jpg',
+            fit: 'cover',
+            tag: 'عمود الامتصاص',
+            title: 'أسطوانة العمود الشفاف (ارتفاع 50 سم)',
+            caption: 'أسطوانة عمود الامتصاص الشفافة بعد الاستلام والفحص قبل تركيب الفلانشات والمشابك المبطنة بـ EPDM وتعبئة حلقات راشيج.'
           }
         ]
       },

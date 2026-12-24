@@ -137,9 +137,10 @@
         const dy = y - this.lastY;
         this.lastX = x;
         this.lastY = y;
-        this.target.yaw += dx * 0.0075;
+        // Drag right -> front of rig moves right; drag down -> top tilts forward
+        this.target.yaw -= dx * 0.0075;
         this.target.pitch = Math.max(-0.32, Math.min(0.82, this.target.pitch + dy * 0.006));
-        this.velYaw = dx * 0.0025;
+        this.velYaw = -dx * 0.0025;
         this.velPitch = dy * 0.002;
       };
 
@@ -159,9 +160,10 @@
 
       this.canvas.addEventListener('touchmove', (e) => {
         if (e.touches.length === 1 && this.isDragging) {
+          e.preventDefault();
           onMove(e.touches[0].clientX, e.touches[0].clientY);
         }
-      }, { passive: true });
+      }, { passive: false });
 
       this.canvas.addEventListener('touchend', onUp);
 
