@@ -35,7 +35,7 @@ window.PROJECT_DATA = {
         title: 'Smart Laboratory-Scale Carbon Capture & Real-Time Monitoring System',
         desc: 'A compact, mobile counter-current packed-bed CO₂ absorption rig utilizing a promoted K₂CO₃ + Piperazine aqueous solvent, borosilicate 3.3 absorber column, TIG-welded SS304 frame, and ESP32 real-time multi-sensor monitoring.',
         university: 'El Sewedy University of Technology (SUT)',
-        department: 'Energy, Electrical, Electronics & Cyber Security',
+        department: 'Energy, Electrical, AI & Cyber Security',
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'Academic Supervision:',
         ctaExplore: 'Explore 3D Prototype',
@@ -421,13 +421,13 @@ window.PROJECT_DATA = {
       team: {
         eyebrow: 'THE ENGINEERS BEHIND THE SYSTEM',
         title: 'Project Team',
-        subtitle: 'Second-year engineering and technology students at El Sewedy University of Technology (SUT), combining software & cybersecurity, CAD fabrication, embedded ESP32 control, and electrical & electronics engineering.',
+        subtitle: 'Engineering and technology students at El Sewedy University of Technology (SUT), uniting energy engineering, data science & AI, cybersecurity, CAD fabrication, embedded control, and electrical & electronics engineering.',
         supervisorsLabel: 'Academic Supervisors',
-        membersLabel: 'Core Engineering Team (6 Members)',
+        membersLabel: 'Core Engineering Team (7 Members)',
         filters: [
-          { key: 'all', label: 'All Members (6)' },
+          { key: 'all', label: 'All Members (7)' },
           { key: 'energy', label: 'Energy & Process' },
-          { key: 'software', label: 'Web & Cyber Security' },
+          { key: 'software', label: 'Software, AI & Cyber Security' },
           { key: 'hardware', label: 'CAD, Hardware & Embedded' },
           { key: 'electronics', label: 'Electrical & Electronics' }
         ],
@@ -505,6 +505,18 @@ window.PROJECT_DATA = {
             bio: 'Collaborates on laboratory-scale CO₂ absorption analysis, thermal energy systems, and performance tracking—bringing industrial internship exposure at El Nasr Petroleum Company and Misr Petroleum Company alongside applied projects in solar thermal collectors, solar tracking, and RLC circuit analysis.',
             skills: ['Carbon Capture', 'Energy Systems', 'AutoCAD', 'Python', 'Excel & Analysis'],
             email: 'afnan250100365@sut.edu.eg'
+          },
+          {
+            index: '07',
+            category: 'software',
+            track: 'AI, Data & Media',
+            name: 'Malek Mohamed El Agamy',
+            major: 'Data Science & AI Technology · Undergraduate Student',
+            university: 'El Sewedy University of Technology (SUT)',
+            role: 'Data Science, AI Analytics & Visual Presentation',
+            bio: 'Combines Data Science & Artificial Intelligence studies with hands-on robotics and embedded hardware experience (1st Place, Open Category at RoboGames Egypt — NATCar with Arduino C/C++ & 3D printing), alongside entrepreneurial leadership, Adobe Photoshop branding, and PR communications.',
+            skills: ['Data Science & AI', 'Arduino (C/C++)', '3D Printing', 'Adobe Photoshop', 'PR & Presentation'],
+            email: 'malekmohelagamy@gmail.com'
           }
         ]
       },
@@ -541,7 +553,7 @@ window.PROJECT_DATA = {
         title: 'نظام معملي ذكي لالتقاط الكربون والمراقبة الفورية',
         desc: 'وحدة تجريبية مدمجة لامتصاص غاز ثاني أكسيد الكربون بالتدفق المتعاكس باستخدام محلول K₂CO₃ المعزّز بالبيبيرازين (PZ)، وعمود زجاجي من البوروسيليكات 3.3 محشو بحلقات راشيج، وهيكل ستانلس ستيل SS304 مع منظومة مراقبة ذكية بمتحكم ESP32.',
         university: 'جامعة السويدي للتكنولوجيا (SUT)',
-        department: 'هندسة الطاقة، الكهرباء والإلكترونيات والأمن السيبراني',
+        department: 'الطاقة، الكهرباء، الذكاء الاصطناعي والأمن السيبراني',
         academicYear: '2026 / 2027',
         supervisorsPrefix: 'تحت إشراف:',
         ctaExplore: 'استكشف النموذج ثلاثي الأبعاد',
@@ -927,13 +939,13 @@ window.PROJECT_DATA = {
       team: {
         eyebrow: 'المهندسون خلف هذا المشروع',
         title: 'فريق العمل',
-        subtitle: 'طلاب الفرقة الثانية بجامعة السويدي للتكنولوجيا (SUT)، يجمعون بين الأمن السيبراني وتطوير الويب، والتصميم الهندسي والتصنيع، والتحكم بمتحكم ESP32، وهندسة الكهرباء والإلكترونيات.',
+        subtitle: 'طلاب الهندسة والتكنولوجيا بجامعة السويدي للتكنولوجيا (SUT)، يجمعون بين هندسة الطاقة وعلوم البيانات والذكاء الاصطناعي والأمن السيبراني والتصميم الهندسي والتصنيع وهندسة الكهرباء والإلكترونيات.',
         supervisorsLabel: 'الإشراف الأكاديمي',
-        membersLabel: 'أعضاء الفريق الهندسي (6 أعضاء)',
+        membersLabel: 'أعضاء الفريق الهندسي (7 أعضاء)',
         filters: [
-          { key: 'all', label: 'جميع الأعضاء (6)' },
+          { key: 'all', label: 'جميع الأعضاء (7)' },
           { key: 'energy', label: 'الطاقة والعمليات' },
-          { key: 'software', label: 'الويب والأمن السيبراني' },
+          { key: 'software', label: 'البرمجيات، AI والأمن السيبراني' },
           { key: 'hardware', label: 'CAD والعتاد والأنظمة المدمجة' },
           { key: 'electronics', label: 'الكهرباء والإلكترونيات' }
         ],
@@ -1011,6 +1023,18 @@ window.PROJECT_DATA = {
             bio: 'تشارك في دراسة وتحليل عملية التقاط ثاني أكسيد الكربون المعملي وأنظمة الطاقة والحرارة وتتبع مؤشرات الأداء—مدعومة بتدريب صناعي في شركتي النصر للبترول ومصر للبترول ومشاريع تطبيقية في المجمّعات الشمسية الحرارية وتتبع الشمس وتحليل دوائر RLC.',
             skills: ['التقاط الكربون', 'أنظمة الطاقة', 'AutoCAD', 'Python', 'تحليل البيانات Excel'],
             email: 'afnan250100365@sut.edu.eg'
+          },
+          {
+            index: '07',
+            category: 'software',
+            track: 'الذكاء الاصطناعي والبيانات والإعلام',
+            name: 'مالك محمد العجمي',
+            major: 'تكنولوجيا علوم البيانات والذكاء الاصطناعي · طالب بكلية التكنولوجيا',
+            university: 'جامعة السويدي للتكنولوجيا (SUT)',
+            role: 'علوم البيانات، تحليلات الذكاء الاصطناعي والعرض المرئي',
+            bio: 'يجمع بين دراسة علوم البيانات والذكاء الاصطناعي وخبرة عملية في الروبوتات والأنظمة المدمجة (المركز الأول في RoboGames Egypt بمشروع NATCar باستخدام Arduino C/C++ والطباعة ثلاثية الأبعاد)، إلى جانب مهارات ريادية في التصميم المرئي بـ Adobe Photoshop والعلاقات العامة وتقديم المشروع.',
+            skills: ['علوم البيانات و AI', 'Arduino (C/C++)', 'الطباعة 3D', 'Adobe Photoshop', 'العرض والتواصل'],
+            email: 'malekmohelagamy@gmail.com'
           }
         ]
       },
